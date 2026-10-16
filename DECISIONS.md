@@ -1,4 +1,4 @@
-# Decisions log
+# Decisions Log
 
 Last updated: 2026-10-15. This records how the classifier data was built and why, in pipeline order. The source of truth for cleaning and masking is `src/preprocess.py`; the lists below are copied from it for the record.
 
