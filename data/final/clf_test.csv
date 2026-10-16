@@ -1,0 +1,943 @@
+id,text,label
+5458,And? What do you have to say for yourself?,1
+5459,And even they can be a little bit...,1
+5460,I am surrounded by madness.,0
+5461,"By all means, do something less exceptional, and think of me while you're doing it.",1
+5462,"I have missed you. And now you're all mine, and I'm all yours. Until morning at least.",1
+5463,"Trust I don't want to be torn apart and reborn a mind flayer, then. Because this arrangement is my best chance to avoid that.",1
+5464,"Wonderful! The more, the merrier.",0
+5465,"Gods... No, try to think outside the box. Just a little.",1
+5466,The orthon is nothing. I'll have my satisfaction when [NAME] makes good on his word.,1
+5467,Indeed.,1
+5468,These woods feel unsettling - like they're dangling on the edge between life and death.,1
+5469,"My old - well, a long time ago someone carved some runes into my back. I'd rather like to know what they say.",1
+5470,"I shall be the very model of virtue, cross my heart and hope to - ...uh.",1
+5471,You know who I am - you saw inside my head. [NAME]. We were on the ship together.,0
+5472,So... I gather your affections have drifted elsewhere. Curious.,0
+5473,All set?,0
+5474,"What's done is done, I suppose. But I'd be loathe to cause such destruction again. Not unless the alternative is far, far worse.",0
+5475,Perhaps [NAME] gave you have permission to be here? I was foolish trying to court you when what you truly desired was to be conquered.,0
+5476,You'll have to speak slowly. I'm finding quite difficult to concentrate with my condition gnawing at my insides like a teething displacer kitten.,0
+5477,Hmm. Hrmmm.,1
+5478,"Oh don't be like that - you've made your bed, now go roll around in it with your new beau.",0
+5479,You expect me to believe you? The inquisitor is [LORE]'s judgement made flesh. My Queen would not abandon me!,0
+5480,To not being poisoned - how about that?,0
+5481,"Oh marvellous, you've already met.",1
+5482,Hells. They've taken the Blade to his final frontier.,1
+5483,Listen close - the Emperor spoke only in half-truths. Let us remember our history together.,0
+5484,Not now.,1
+5485,Maybe they can be controlled just as easily.,1
+5486,Speak.,0
+5487,"The Blade of [LORE]. Thought I'd shaken you for good after the mind flayer ship. But you just can't get enough of me, can you.",0
+5488,Well - look at us. We've never been more powerful.,1
+5489,"Bah - let [LORE] exact her own revenge, if she's so inclined. Our concerns lie far elsewhere.",0
+5490,"Ah, dance, the true language of love.",0
+5491,"I know you're there, Godey. Stop skulking and show yourself.",1
+5492,I'm a vampire - forever young.,1
+5493,"[LORE] protocol is clear: when infected with a [LORE] tadpole, we must report to a ghustil for purification.",0
+5494,"Still, we're not there yet. Maybe you'll see the light yet.",1
+5495,"So, Grand Duke-to-be, is it? Should I bow? Or do a little curtsey perhaps?",0
+5496,Mercy? You showed goblins mercy? The half-orc won't like this.,1
+5497,I just worry that we're not considering all our options when it comes to our uninvited guests.,1
+5498,"Well... no, not particularly. But it's better than facing up to it, at least.",1
+5499,Not at all! Blood is life essence. And some creatures have so much more life than others.,1
+5500,"Indeed you will, my love. I can't wait.",1
+5501,"Excuse me? I'm an eternally young vampire, not your doting grandmother.",1
+5502,I... I don't know. I can't remember.,1
+5503,Protocol Three-Hundred One: 'Every great tragedy stems from reckless roots.' Words I shan't forget.,0
+5504,"We're close. Soon, we'll slay the Netherbrain and end the Grand Design.",0
+5505,"Well, that was disgusting.",1
+5506,"Think of it as vampirism. You need blood to sustain yourself, I need magic.",0
+5507,I have - had - this old friend. Really old. She must've been around a hundred and forty by the time I met her.,0
+5508,- and I will have [LORE]'s eternal regard. She will cleanse me. She will ascend me.,0
+5509,"You think I'd kill you, just like that? Darling, I would never!",1
+5510,The way you dealt with the refugee situation showed you can make the choices that need to be made.,1
+5511,"You had a choice, [NAME], and you failed me. But I'm not an unreasonable woman.",0
+5512,There we go. Clean and deep.,0
+5513,"The strong had two centuries to pluck me from torture, but no one came. No, it was the mind flayers that rescued me.",1
+5514,"I'm not going to hurt anyone, and I'm certainly no devil.",0
+5515,And the vaunted blade - it is mine.,0
+5516,"You know what to do. When we next enter the Astral Prism, we will break [NAME] free.",0
+5517,"You'd make a fine Three-Dragon Ante player, you know.",0
+5518,"A little inn in the city - the Singing Lute, it's called. If it's anything like it used to be, we'll have the place all to ourselves.",0
+5519,I'm glad you trusted me enough to tell me. That means something to me.,0
+5520,Absolutely not.,1
+5521,"Just as well, perhaps. Beat anything for long enough and it'll snap.",1
+5522,I... forgive me.,1
+5523,[NAME] could do with a rest.,0
+5524,Exactly! I can be better than him. Stronger. More powerful. More -,1
+5525,You're here. Just like it told me.,0
+5526,Oh. All right. Well - good night. I had a great time with you. Really great. I... hope you did too.,0
+5527,"Well, at least you purr for me...",1
+5528,"Oh. Another time, of course.",0
+5529,"It's broken - it won't save us from a dusky evening, never mind a curse.",1
+5530,"So, you didn't fancy sharpening up the old moniker? I'd have thought the 'Blade of [LORE]' might be feeling a bit dull after all you've been through.",0
+5531,"I do like her spirit. I don't like her chances, but her spirit? Excellent.",1
+5532,"For a wizard, to have the love of the goddess of magic herself...",0
+5533,"Might've, if you spent any time in the Outer City. We didn't exactly hide ourselves under a bushel.",0
+5534,What you thought was best...? This was important to me - this was everything to me.,0
+5535,Not that I've seen this face. Not since it grew fangs and its eyes turned red.,1
+5536,"Might I suggest getting it back? I don't travel with you for your personality, you know.",1
+5537,"I won't forget this, [NAME]. Not ever. You may look like a devil, but you're one of the most noble men I've ever met.",0
+5538,"Let's finish up here quickly - the sooner we can get your magic back, the safer we'll be. Until then, try not to die.",1
+5539,"Oh, come on, let her stay - we have room to spare.",0
+5540,"Hold very, very still.",1
+5541,"He won't. Someone wrong-footed him about me, and I'm betting we'll find out who before long.",0
+5542,"I've no objection to being nice, of course. Once I have the power to bend others to my will.",1
+5543,"Couldn't agree more. The girl wasn't innocent, but that doesn't mean she was guilty.",0
+5544,Absolutely. It's just that I was kidnapped by a tentacle-faced -,1
+5545,"I really fell for you, you know. But then... something about you changed. I can't be at such odds with you and be your lover. Not anymore.",0
+5546,"Thanks for trusting me, [NAME]. It means a lot to me that you feel I've earned it.",0
+5547,"Glad you ask. I think if I focus I can - ngh, it's so hot!",0
+5548,I promise I will not betray your trust. You kept me by your side despite the menace that I am.,0
+5549,"I'm just saying there's an opportunity here. If we can control the tadpoles, we can keep ourselves safe and liberate the world from this evil.",1
+5550,Is it? What do you see when you look at me?,1
+5551,In an old pair of boots? In an abandoned outhouse? In my own bedroll?,1
+5552,"Well that's disturbing. Still better than having an actual conversation with him, though.",1
+5553,This isn't the time or the place.,1
+5554,Consider the parasites in our skulls and think - how many others have the mind flayers infected? Hundreds? Thousands?,1
+5555,"Squiddies have gone to war, is my guess.",0
+5556,"As you like. Hopefully my own remains are treated with a little more dignity, when the time comes...",0
+5557,Pathetic and profane. You've the brain of a child.,0
+5558,"Well well, it likes you. Whatever the hells it is.",1
+5559,"Hells, you actually did it. I'm... happy for you? I think.",1
+5560,- but you have stoked fires I didn't know I possessed.,0
+5561,"I wondered if you'd have kissed me, if you could.",0
+5562,"Not now, I need to think.",1
+5563,Gut him? I'd rather toast him. He could've gone for my throat.,0
+5564,"It's nothing compared to - well, other things I could be dining on. But significantly better than the rats and bugs [NAME] served me.",1
+5565,"Of course, this all assumes we live long enough to find this '[LORE]'. But I'm feeling optimistic.",1
+5566,"Ew, gods, I do not want whatever's inside that guy all over me.",0
+5567,It may soon come to an end if you don't shut your mouth.,1
+5568,"Let's finish up here and then get away from that damned plant. Until then, we'll keep you safe.",1
+5569,Funny how the line between 'fool' and 'hero' is so thin.,0
+5570,"The graveyard's ancient, but the graves are fresh.",1
+5571,It was exactly as appetising as you'd think.,1
+5572,Thank you. I appreciated that.,1
+5573,"And by rights I should be cinders blowing in the wind, but something's protecting me.",1
+5574,I will await that death alone.,0
+5575,"Yes - against her will, without rhyme or reason!",0
+5576,"But if you want a true vampire, I'm happy to recommend one.",1
+5577,"That's the obvious option, yes, but consider the alternatives.",1
+5578,"Pity, I kind of liked her. Oh well.",1
+5579,I know. One of my many fine qualities.,0
+5580,Must be the Moonlantern - though it's dark as a moonless night within.,0
+5581,How could I not? We are both veritable terrors on society.,1
+5582,Then that will do.,1
+5583,All right. Some company wouldn't hurt on the road - especially if there's trouble.,0
+5584,"I know what it is to hunger... and I know what it takes to keep that hunger under control. He's done that so far, despite his condition.",0
+5585,"And if anyone should believe in forgiving and forgetting, I should.",1
+5586,Just remember to fetch me next time. I'd hate to think you were holding out on me.,1
+5587,Please let this work...,0
+5588,Wonderful! I'd hate to be destroyed by any common old magic.,1
+5589,"It might sound harsh, but we're desperate, thrown together by fate. We both might want to see things that aren't truly there.",0
+5590,Hey! I need some help.,1
+5591,And I think they'll stop once I deal with you.,0
+5592,"Grant me the time and guidance I need to become your vessel, my lady.",0
+5593,I do trust you. But some things... Some things are kept in the dark for good reason.,0
+5594,Isn't it obvious? I'm going to kill [NAME].,1
+5595,"Gods. [LORE]? She's fucking evil, [NAME].",0
+5596,Probably best if I keep a low profile. They used to know me all too well in the Elfsong.,1
+5597,"To you, maybe. To me it's just another thing [NAME] took.",1
+5598,No.,1
+5599,"Your lie is plain as fangs in your mouth, and still you stand by it.",0
+5600,"Hahaha! Oh, that was awful.",1
+5601,Been so long I can hardly remember.,0
+5602,"How long have you been pacted to [NAME], [NAME]?",0
+5603,"Your prowess in battle is remarkable, as is your battle stance itself.",0
+5604,"The Dark Justiciars' true seat of power must be somewhere nearby. You should find it, and realise your dream at last.",0
+5605,"Yes! Amazing. Put on your least bloody tunic and meet me back here. Eee, I'm so excited!",0
+5606,Probably.,1
+5607,I do enjoy our conversations. What do you need?,0
+5608,"No, these tadpoles are a gift I intend to use to the fullest. You should do the same.",1
+5609,"Ah, to be deemed worthy by the great [NAME] of [LORE] [LORE].",0
+5610,[LORE]'ka sivim hrath krash'ht. Only in [LORE] may we find light.,0
+5611,A weapon is only an asset for as long as it isn't pointed at you.,0
+5612,What a waste.,1
+5613,Watch this. Wait. Maybe not.,0
+5614,"Very well. Let's... let's not speak of this again. Given my condition, I'm not sure it's wise for me invite undue stress upon myself.",0
+5615,"But what about [NAME]? Losing you could nudge him to a dark path. Are you truly willing to sacrifice what you have with him, for me...?",0
+5616,"Anyway, the bear will sustain me. And it's a marked improvement over the rats and flies [NAME] would feed me.",1
+5617,"And what do you see, exactly?",1
+5618,How we get in remains to be seen.,0
+5619,"Please, do not not dredge that up. My unhappiness has only just settled to the bottom.",0
+5620,Shka'keth! I should have your head for interfering with protocol.,0
+5621,"Hey, uh, Honk, I think we ordered the -",0
+5622,"I'll think about it, but no promises.",1
+5623,"Tir'su script, scratched in the ground. As I expected: the [LORE] must be nestled somewhere in these mountains.",0
+5624,"No, after you.",0
+5625,"Oh, how ignorant of me. So it'll be free of foul-smelling beasts, then?",1
+5626,"I can't believe it. Thank you, [NAME]. Thank you so much.",0
+5627,No. Please. Not again!,1
+5628,"But you look pretty good yourself, I have to say. Now - let's get some shut-eye before I say something I regret and lie awake in rictus horror all night.",0
+5629,I haven't even had a bath since the abduction. I must reek of illithid slime.,1
+5630,What's this? A clever little hideaway?,1
+5631,"Perhaps later, when we're alone...",0
+5632,[LORE]'s blessings upon you.,0
+5633,I suppose it was. And don't worry - I'm not going to toss your belongings into the campfire or anything.,0
+5634,"When you worship [LORE], secrecy is everything. We'll sacrifice our own memories when ordered to.",0
+5635,"High-powered explosives do sound fun, but must we waste them saving lives?",1
+5636,"The orb's power is undiminished. If we do not succeed, I will not hesitate when the time comes.",0
+5637,I wouldn't worry. We're better off without her.,1
+5638,Let's see where the night takes us.,1
+5639,"Hup hup, eh? I haven't got forever.",0
+5640,It's you - our little idol thief from the druids' grove!,1
+5641,"Easy for you to say, you won't have to taste whatever sludge is in those veins.",1
+5642,"So, you and [NAME], is it? I suppose that little spark we shared has been snuffed out then. I don't blame you though - she is a... compelling prospect.",0
+5643,"Apologies - I am a babbling brook of romantic verbage. Consider my mouth sealed... until you have use for it, of course.",0
+5644,"So do I, I've never tried my hand at seducing a devil.",1
+5645,And being able to walk in the sunlight opens a lot of doors for me. Maybe some coffins too.,1
+5646,"'Nothing' is doing a number on you, then, but suit yourself.",1
+5647,"I'm just saying there's an opportunity before us. If we can control the tadpoles, we can keep ourselves safe and enjoy a little world domination on the side.",1
+5648,You can't look at the world and tell me I'm wrong.,1
+5649,It would be my pleasure.,1
+5650,"It's still a no, I'm afraid.",1
+5651,"You'll 'get back' to me? This is important, devil. When?",1
+5652,"I'm sorry, but could you excuse us a moment?",1
+5653,I'll be in quite a spot of mortal peril if you let me keep distracting myself dreaming instead of doing.,1
+5654,Well of course I'm jealous! It's not every day you can do a horizontal dance with a devil.,1
+5655,"This is serious business, devil.",1
+5656,"Keep 'em clean and dry, apply a bit of seed oil now and again, and they'll shine.",0
+5657,Don't mind me. I'm just enjoying the show.,1
+5658,"Ah, you need a bit of enticing, let me see.",1
+5659,"Are you now? Don't make promises you can't keep, darling.",1
+5660,I think we've said enough.,1
+5661,It helps me create all new memories.,0
+5662,"Fine, I'll do it.",1
+5663,"You've been keeping a secret, [NAME]. And I don't like secrets.",0
+5664,"Well of course I would have! Sweet hells, it's not every day you can do a horizontal dance with a devil.",1
+5665,[LORE] Towers at last. Make no mistake - I will have answers about these [LORE] tadpoles.,0
+5666,Make it brief.,0
+5667,"She may not be much of an asset, but I doubt she'll be a hindrance. Let her stay.",0
+5668,"The city. [LORE]. Home. I can almost taste it, you know. Not even [NAME] can spoil that.",0
+5669,I was hoping for a toast. Any suggestions?,0
+5670,[NAME] can stay at camp.,0
+5671,I'll see you at camp then. Be safe - I'm not sure how we'd manage without you.,0
+5672,"I look forward to the day. Meanwhile, my hunger for you will only deepen.",1
+5673,"No, I'll be safe when I'm powerful enough to grind [NAME] into the dust. Powerful enough to do whatever the hell I want.",1
+5674,Every part of your perfect body whispers temptation - it's as if the Gods made you just to ruin me.,1
+5675,"You make it sound like a harvester devil's coming for you, [NAME].",0
+5676,The devil turns up where it pleases him. But we're bound to run into him soon.,1
+5677,"You fight well, but you're so efficient. Why not have a little fun?",1
+5678,"You know, I could've used a few friends. Pity that won't be any of you.",0
+5679,He looks set to burst - and we'll probably be left hip-deep in his juices.,0
+5680,"I thought I could trust you, which was no small thing. Now I'm not sure what to think.",1
+5681,Always.,1
+5682,What do you need?,0
+5683,I hoped you would come.,1
+5684,Thankfully I've had my needs met this evening. I found a bear.,1
+5685,Get out. And don't show your face again.,0
+5686,Never!,1
+5687,"But hang on, this isn't first date talk. Tonight, I'm a mystery to you, and you're a mystery to me.",0
+5688,Isn't it obvious?,0
+5689,"Look, I'm all for killing him, but what's in this for us?",1
+5690,There's an air about it like a soft mist. [LORE] to be sure.,0
+5691,Well... yes.,1
+5692,"I'm buying, all right? Let it be said, let it be written, let it be done.",0
+5693,A devil? I didn't take the Blade for a fool. I'm - ngh!,0
+5694,Quick thinking! At least there's a silver lining to having yourself horribly scarred for life.,0
+5695,What is it? What do you see?,1
+5696,I won't lie... I feel a little sorry for her. But only a little bit.,0
+5697,You did it. You saw the price of freedom and decided to pay it. I - ... I'm proud of you. Well done.,1
+5698,"Might I suggest getting it back? We can't have anything happen to our favourite sorcerer now, can we?",1
+5699,It took your power and your sense of humour? How wretched.,1
+5700,"Please, I do not need to hear of your joint aches and privy sorties again.",0
+5701,I might have learned more had your mouth remained closed.,0
+5702,Of course!,1
+5703,"Things haven't really changed - I'm still the same sweet, loveable rogue. My smile is just a little... sharper.",1
+5704,It was a rough night.,1
+5705,Think the bar is open?,0
+5706,What's happening? Speak to me. Wake up!,1
+5707,"I'm all for killing her, but let's get that power first, hmm?",1
+5708,"You let [NAME] live. I suppose I should be angry - but at this point, I'm simply amused.",0
+5709,There's still plenty of wine and the whole night ahead of us.,0
+5710,I would be glad to join you.,1
+5711,Curious. I drained you dry. Yet your body seems no more worse for wear.,0
+5712,"In your case, it's practically a vital organ. Though the veil seems to lift that little bit every day, and I just see... you.",0
+5713,So's any meal worth having.,1
+5714,I will have to decline.,1
+5715,I was going to say the very same thing... as soon as I worked up my courage a little.,0
+5716,"Gods, you have so much to learn. Repeat after me: honey muffin, sweetie pie, sugarplum.",1
+5717,"Well, it's not called 'Grey Harbour' for nothing.",1
+5718,"A stream of pure, undiluted [LORE]. I only have to reach out, and it will carry me to [LORE], wherever she may be.",0
+5719,"All these accolades from the Tieflings are nothing compared to the sound of my name, cried from your lips.",1
+5720,My - what? But I don't...,1
+5721,"I wasn't expecting it, but I'm glad to have some company on this journey.",0
+5722,"Less 'quiet party with friends', more 'days of hedonistic debauchery'. But otherwise, yes.",1
+5723,"Dangerous or not, you need all the help you can get.",0
+5724,But let us not question the wisdom of our Queen. We can see but to the horizon. [LORE]'s sight pierces the many planes.,0
+5725,"Can't say that it did. I'm not entirely sure we made the right decision there, if I'm being honest with you.",0
+5726,The occasional night of passion aside.,1
+5727,"This [LORE] blight... this orb, for lack of a better word, is balled up inside my chest. And it needs to be fed.",0
+5728,"Almost pleasant, travelling with company. If you ignore all the... less pleasant aspects.",0
+5729,Six months until he's free? You little rat.,1
+5730,"Ever the pragmatist in chief, aren't you?",0
+5731,"We enjoyed each other's company - body, mind and soul. But even so, I desired more.",0
+5732,Just remember that you helped me reach my potential. What you see before you are the fruits of your labours.,0
+5733,Beautiful. Lethal. The [LORE] is everything I thought it'd be.,0
+5734,"Hah. Look, I'm sure you'd rather live without 'em, but those babies are absolutely magnificent. As far as I'm concerned, you've never looked better.",0
+5735,You took the gold? I was rather hoping for the body...,1
+5736,We should head back.,0
+5737,"Hear, hear.",0
+5738,"Your sense of humour is still intact, at least.",1
+5739,"I existed, that was enough for him. He revelled in having power over me.",1
+5740,"Mirrors aren't much use, but being reflected in someone else's eyes?",1
+5741,I have a confession.,0
+5742,What in the hells - oh no. Not again.,1
+5743,"You never know, a walking bomb could come in handy some day. I say he stays.",1
+5744,Funny. Very funny.,1
+5745,"You know, I've been thinking. And I think there's something I should tell you.",1
+5746,Another quirk of my affliction.,1
+5747,"You will reward her faith in you. When the time comes, you will be ready.",0
+5748,"Right here in [LORE], more or less. My folks are long gone now, but they raised me in the Outer City. Dad was a porter in town, mum did laundry. Still think of her when I smell clean sheets.",0
+5749,Step one of starting a conversation: think before you speak.,1
+5750,"Here's my little treat with their cheeks all flushed. You will come to my bed tonight, won't you?",1
+5751,Impossible. You leave your stamp everywhere you go. Just look at me - absolutely besotted.,0
+5753,Could we not?,1
+5754,"That should do nicely. It'll be worth the trek back, I promise. We can go in your own time, but let's be careful advance too far forwards. I'd hate for us to miss our chance because events took a turn.",0
+5755,I'm going to go out on a limb and assume that [NAME] may not be keen to share you with me.,0
+5756,"It's certainly one of the more unsightly shape-shiftings I've seen, but we can't all be blessed with the elegance of an aasimar transforming in the heavens, can we?",0
+5757,Let's find our own little piece of nowhere. Somewhere we can lose ourselves and forget all this madness.,1
+5758,"Meaning things will start becoming easier for us, or our situation will deteriorate from here...?",0
+5759,Because there's something wrong with her blood. I can smell it from here - it's rank.,1
+5760,You tortured us. For days at a time.,1
+5761,"Don't be. He's charming enough, well-read and well-groomed. You could end up with worse specimens at your side.",0
+5762,Let them. Heroes are half the damn problem. Fools that believe in right and wrong - good and evil.,1
+5763,Sometimes it can be difficult to know what you want - what you need - until it's already lost to you. I know that from experience.,0
+5764,"Breaking into druid chambers to steal a sacred relic? Oh, she sounds like fun.",1
+5765,So... was there anything else?,1
+5766,"I see... a hundred years is too far back, for what I had in mind. No matter.",0
+5767,"Still, that was the past. I'll never have to grovel for him again.",1
+5768,"Well, we've made it this far without anyone sinking their teeth into anyone else.",1
+5769,"It doesn't quite make up for the lack of a reflection, mind you.",1
+5770,You'd have us debate? That [LORE] jack-in-the-box should be a blip on the horizon by now!,1
+5771,Heyy!,0
+5772,Oh. Go on...,1
+5773,"It's an indulgence, I'll grant you, but a weakness? A well-presented face can open a lot of doors.",1
+5774,Ageing? What do you mean 'ageing'?,1
+5775,"But you... you I'll remember. Have a fine evening, dear.",1
+5776,"Leads into the Undermountain, you see - full of death, danger, and vast amounts of treasure. Hard to resist.",0
+5777,Please? Please come and help me?,1
+5778,"Which means you are either a halfwit, or you think I am.",0
+5779,"Something the matter? I should hope not, after the time we spent together. My spirits are... thoroughly lifted.",0
+5780,Suit yourself.,1
+5781,Well this is... different.,1
+5782,My face is just some dark shape in my past. Another thing I've lost.,1
+5783,"There's a secluded place nearby that should do nicely. Wait until the others are asleep, then come and find me there.",1
+5784,How about this one:,1
+5785,Can't hide it - I'm certifiably wonderful.,0
+5786,Hmm. You wanted something?,0
+5787,I don't intend to grovel before anyone!,1
+5788,After... after everything? Everything you said? Everything I said? You...,0
+5789,I already have enough illithid filth in my head - I don't want it in my stomach as well.,1
+5790,Just think - how many others are walking around infected with these parasites? Hundreds? Thousands?,1
+5791,Very good. Now just tell me I'm beautiful and we can call it a day.,1
+5792,"Dominant, self-centred, savouring another's loss...",0
+5793,"I would keep the murders in our own camp to a minimum, but otherwise we're very much on the same page.",1
+5794,"Pray if you want, but they won't thank you for it. The dead are an ungrateful lot.",1
+5795,Oh... yes. I suppose we'll have to.,0
+5796,Pause. Is he flirting with you?,0
+5797,"I'm looking too, but not seeing very much.",1
+5798,Lots of people make promises. Few keep them.,0
+5799,You're fetid - full of corruption.,1
+5800,Do you always take on such terrifying foes?,1
+5801,Hello? Anyone there?,1
+5802,Careful - keep seeking me out like this and people may think we're rekindling things. Did you want something?,0
+5803,"That's the spirit, just keep moving forward. And hope the past never catches up to you.",1
+5804,"I think you may be overestimating his willingness to share - he may seem like the carefree hedonist, but there's something fragile beneath the facade.",0
+5805,"He took a little of my blood, I took all of his.",1
+5806,Fine. I'll be here whenever you rediscover your taste in company.,0
+5807,A map to a githyanki [LORE]. My cure is nestled in the mountains.,0
+5808,"Ooft, you are a very Cone of Cold!",0
+5809,"If you don't remember how much you enjoyed it last time, I would like to try again, until you can think of nothing else.",1
+5810,"Gods - we're not back, are we?",1
+5811,"If ceremorphosis takes place, all trace of your former self will be subsumed into the mind flayer's hive. So, to still be here, if a mite forgetful? Still a win in my book.",0
+5812,I have ventured far from shadows. I have shared words with unbelievers. I have followed your teachings imperfectly.,0
+5813,"Well? Go on, then - it's rude to keep a goddess waiting.",1
+5814,It sounds like death would be a mercy. Let's deliver it.,1
+5815,Well. Now you know.,1
+5816,"Well, so are you, but we keep you around, don't we?",0
+5817,"That feels... good. I'm still burning hot as Hell's hole, but I feel less... changeable. Cheers, mate.",0
+5818,"Power is just a tool, it's people that are good or evil.",1
+5819,She wouldn't ask such a thing if it weren't our only means of survival. However much she's annoyed at me.,0
+5820,Yes. Rocky bodies named after a false goddess.,0
+5821,I don't have to do anything.,0
+5822,I can't see anything else! I can't shake it.,0
+5823,I'll be waiting.,1
+5824,[LORE]'s name is no more our concern than a gnat's egg. Turn your attentions to something of actual import.,0
+5825,"The summoning channel [LORE] has provided is for me alone. No one else is permitted to enter it, no matter how talented a user of the [LORE] they are.",0
+5826,It's enough to put you off tentacles for life.,1
+5827,"Things have changed, Godey. We might surprise you.",1
+5828,Is it? What good is freedom if I'm always watching the shadows?,1
+5829,"You're comparing plonk to vintage wine. You can make merry with either, but they are not the same.",1
+5830,"Another ruined temple, full of foul-smelling beasts, spoiling for a fight.",1
+5831,A vampire?,1
+5832,"And if nothing else, think of what's ahead. We need each other if we're going to survive this.",1
+5833,"That would explain the stench, yes.",1
+5834,"After all, who could resist such a delectable neck?",1
+5835,"It's a summoning channel, the kind [LORE] once used to call me to her side. I only have to reach for it, and it will take me to her side.",0
+5836,Exactly! I knew I could rely on you. Just like you can rely on me.,1
+5837,"Well, they worked on you last time, didn't they?",1
+5838,You villain! I didn't know you had it in you.,1
+5839,Doors can be unsealed. Do you have the key?,1
+5840,"I am enjoying our walks together, aren't you, [NAME]?",1
+5841,"Can't imagine why. You're sound, he's sound. You've got a tadpole, he's got a tadpole. Like jam and scones.",0
+5842,"Excellent. The less time I have to spend with these underdwarves, the better.",1
+5843,"Strangely, no. Once, a mere glimpse of her face would have been enough to turn my insides over, but not this time.",0
+5844,"I rented us a room for the whole night. Just the two of us - alone, finally.",0
+5845,Thank goodness - I was almost worried.,1
+5846,"Confident almost to the point of arrogance I may be, but in this matter I know she'll have wisdom to share. As for whether I choose to act upon it... we shall see.",0
+5847,Wizard... archmage... companion...,0
+5848,In a moment. I need to think.,0
+5849,"All right, but it's very much your loss.",1
+5850,"We'll have to make some new secrets between us, then.",0
+5851,"I tried to convince her. I pouted, I pleaded, I swore my ambition was only to serve her better. But she only smiled and told me to be contented.",0
+5852,But please - enough about me. Sharing's bad for my complexion.,0
+5853,Gods damn it.,1
+5854,Have a good night.,1
+5855,Do. It's not often the universe hands you something like this - we'd be fools to squander it.,1
+5856,"No sense judging someone for who they are. Except devils, obviously.",0
+5857,What good would it do for me to be troubled? We can't save them all.,0
+5858,The boat's heading to [LORE]. I'm almost tempted to stow away.,1
+5859,"The mind flayers gave us power, but left us to our own devices. Whatever they had planned for us, they failed.",1
+5860,"I don't want to lose you either, but...",1
+5861,"Now, I believe adventure awaits. Or misadventure, perhaps. Shall we?",0
+5862,"I'd much rather gaze into your eyes than hers. Yours are capable of tenderness, and feeling. No god could ever compare.",0
+5863,"No, and you're so charming and alluring. It's baffling, really.",1
+5864,"It happens, my dear. Best not to dwell on it. Not if you can move on to the next conquest.",1
+5865,"Once, maybe, but things change - people change. Even if they never imagined they could.",1
+5866,"Oh dear - you're not going to come over all pleasant and homely, are you?",1
+5867,"Indeed they are. Now that I can walk in the sun - well, that opens all manner of doors.",1
+5868,So - assuming you're more willing to take my words to heart from now on - what can I do for you?,0
+5869,I spent centuries as the victim of a corrupt man. It was the mind flayers that plucked me away from that.,1
+5870,"I'm glad you had your fun, then. I am here to provide an endless array of delights.",1
+5871,I can relate. I think I used to have a place of my own I liked to retreat to... but it slips my mind.,0
+5872,Mmm-hmm? This had better be important.,0
+5873,Still no symptoms?,0
+5874,She gives what she can. And you receive her aid gratefully.,0
+5875,Guide me where others fear to tread. Guide me to your embrace.,0
+5876,"Or should I say, positively prosper-puss? Ha!",0
+5877,"Oh, that. A scratch. I ran afoul of a bear.",1
+5878,"I can go on all night with the flattery, but is that really all you want?",1
+5879,"Oh, I don't know. I've fed on things that would disgust most vultures.",1
+5880,"The answer was to try, and the outcome was to fail.",0
+5881,Hello? Show yourself!,1
+5882,Master? I was just coming to see you!,1
+5883,Immortality is only as good as the life you're living. An eternity of luxury sounds a lot better than an eternity of struggle.,1
+5884,Really? Anything in particular?,1
+5885,"Forged with [LORE]'s blessing. Yes, I can most certainly use this!",0
+5886,I can tell it's serious. Whoever's won your heart... I won't stand in your way. I hope you make each other happy.,0
+5887,"Just an insect - I'm sure you'll survive. Besides, it probably figured you for a tasty treat.",0
+5888,You shka'keth.,0
+5889,Were you actually worried I was angry? Oh you sweet little thing - I'm not going to abandon a feast just because someone else had a nibble.,1
+5890,I haven't survived for two centuries by being reckless. And I hope to survive at least two more.,1
+5891,But trust me - you do want to.,1
+5892,And you're rather the opposite of slick. Do you have a point?,1
+5893,"Yeah, I'm very sure. I'd ask for a real secret, but I suppose besides the whole child of [LORE] thing, you've always been an open book.",0
+5894,"Excellent. If we ever become friends, I'll know what to call you.",0
+5895,"All right. Well. Look - I care about who you are, not which god you worship. But... gods, [LORE]?",0
+5896,"Of course, only if you want to.",1
+5897,A tragedy - just think of all that wasted blood.,1
+5898,...and two glasses of wine.,0
+5899,"I thought you witless, gutless, unimpressively bland.",0
+5900,I've figured it out. Exactly what I want to do with you.,0
+5901,Excuse me? That's just mean - we're all adults here.,1
+5902,Just that you... have a big heart. You like doing what's right.,1
+5903,"Of course, if I succeed in wielding the crown, she'll have no say on the matter. But first, we must find a way to claim it.",0
+5904,Thank you for helping me. It was very kind.,1
+5905,She forced her favours upon you. You owe her nothing.,0
+5906,"Ah ha, but a rather beautiful lie, nonetheless.",1
+5907,"We can't have that, can we? It would be very dangerous.",1
+5908,An icicle through the heart would have been kinder.,0
+5909,"You might be a little naive in the ways of the world, but I see promise in you. Ambition.",1
+5910,"During my time locked away in [LORE], I prepared a quite comprehensive speech for her on the subject of our former relationship, and the manner in which it ended.",0
+5911,A githyanki [LORE] must be near; its ghustil has the means to cleanse us.,0
+5912,"Worst guy I ever met. Anyway, how about a toast? Oh - shit!",0
+5913,Let's just go. Standing here chatting gets us nowhere.,1
+5914,[NAME]! You wound me.,1
+5915,"Afraid of the dark, are we? Very well - let us save Nere, if we must.",1
+5916,There's no one here. Can we please kill her and get on with our day?,1
+5917,"And later, when that worm is bursting out of your face and you're trying to scream through your tentacles, remember that you chose this.",1
+5918,"Not the message one hopes to receive from a past lover. But her first love was always the [LORE]. At best, I was a close second.",0
+5919,We need to talk about what just happened.,1
+5920,How dare she snuff out life with as much thought as snuffing out a bloody candle?,0
+5921,"Hmm, let me give it another go:",1
+5922,"A pity, I thought you had more ambition than that.",1
+5923,"When I'm with you, I feel practically alive, yet I crave only to die again with you.",1
+5924,YHURGH!,1
+5925,"I'm one of the reasons people fear the shadows, but even I'd rather investigate this Moonlantern before going to the surface.",1
+5926,"You deserve better. You deserve the best. I wish I could give it to you for the rest of your life, but I swear it for the rest of mine.",0
+5927,"First you sow, now you reap. I trust you shall be more selective going forward, lest it's your blood I spill.",0
+5928,"Praise be to Lady [LORE]. As the sun retreats once again, all becomes your realm.",0
+5929,"[LORE] teaching is as infallible as Queen [LORE] herself. To remove a tadpole, there are but two paths: purification at a [LORE] - or beheading.",0
+5930,"[NAME], but hold on-",1
+5931,"It's beautiful. Strange, but beautiful.",1
+5932,"You do plenty for me, more than you realise. But this cannot be remedied.",0
+5933,"Lies, of course. [LORE] spread a false image of [NAME] as monstrous betrayer, and her knights as the butchers who sliced him through.",0
+5934,"Quite cruelly, too.",0
+5935,A pretty thing. And at least it offers us some protection from the tadpole.,1
+5936,How long do I have?,0
+5937,"There's a point where bravery becomes stupidity. And walking into that would be very, very stupid.",1
+5938,We both want to survive. But why merely survive when you can thrive?,1
+5939,It could open some coffins too.,1
+5940,The end may be close. Time to reap what we have sown.,0
+5941,"Enough stalling. Finish her, and be quick about it.",0
+5942,Pfft. Everyone on this team is nothing but trouble. But I'm sure we can all agree to keep it down to a simmer.,0
+5943,No. I will be slave no longer!,0
+5944,Did our night together mean nothing to you?,1
+5945,"I'm not saying we should trust a goblin, but she sounds very useful.",1
+5946,[LORE] tavki na'zin. I see only - only madness. My queen knows my faith. She would never condemn me.,0
+5947,I'd like to think that would've happened anyway.,0
+5948,Seems it won't take 'no' for an answer.,1
+5949,Don't keep me waiting too long!,0
+5950,"Hardly. There's also gold, sex, revenge - quite the list, really.",1
+5951,"And now I'm left with this gift: the strength to take my own freedom. I'm not afraid to use it, and you shouldn't be either.",1
+5952,A pity - she was fun.,1
+5953,...and two glasses of water.,0
+5954,The Tears follow behind it. Rocky bodies tumbling through the Sea of Night. One of them is my [LORE]: [LORE].,0
+5955,But that's neither here nor there. What matters is everything's out in the open now. Because we trust each other.,1
+5956,"[NAME] gave me just enough to keep me - well, 'alive', for lack of a better word. But never more than that.",1
+5957,He's just like [NAME] - utterly insane.,1
+5958,"That's right, she won't. She can't. She couldn't even lay a finger. AHAHAHAHA!",0
+5959,It's in a devil's nature to conceal the truth - you can't fault yourself for that.,0
+5960,"Oh? And bring him where, exactly?",1
+5961,It's just that I happen to be a - what's the best way to put this?,1
+5962,May we live every day like it's our last.,0
+5963,What are you doing? Stand back! Now!,0
+5964,And that you're a cold-blooded killer. Which I respect.,1
+5965,Avoiding... ceremorphosis... removing... tadpole...,0
+5966,Oh I hope so. A little corruption sounds fun.,1
+5967,"We will comb the mountain pass, and beyond.",0
+5968,"Perhaps not, but now I'm wondering if any of this meant anything.",1
+5969,Even I deserve better than this. We're done.,1
+5970,"Cast aside some of your present company, then we can talk.",0
+5971,"It certainly doesn't seem to have done you any harm. Or rather, you've not yet done me any harm. Still, there are undoubtedly risks to such a transformation.",0
+5972,"Friends can't keep each other warm at night. But yes, it's good that we have each other...",0
+5973,"Always a pleasure to share a moment with you, if not in the way I once envisioned. What do you need of me?",0
+5974,"No, I'm not jealous. Disappointed, maybe.",1
+5975,"More fool me, I suppose.",1
+5976,"Are you really being waylaid by a snack? Let's just look around, vermin be damned.",1
+5977,Blamed it on an imp and never told a soul the truth. Beat that.,0
+5978,"I mean - I think it was a bear? Big head, four legs, hair that gets stuck in your teeth.",1
+5979,Nice and light. Sounds perfect.,0
+5980,Let's not get ahead of ourselves. I belong to Lady [LORE] - don't waste your time coveting what you can never truly have.,0
+5981,"We're here to see the master, but the ballroom door's locked. Give us the key.",1
+5982,"Well, no, I was being generous. But you're not beyond hope.",1
+5983,Not anymore. I'm free now.,1
+5984,All right. Thank you.,1
+5985,You there! Come here - I need help.,1
+5986,"You may have his trust, but you've lost mine. Farewell.",0
+5987,I can't unlock this from here.,0
+5988,"I was just a kid, but I knew what she meant. I thought about it a lot while I was in the Hells.",0
+5989,"Just think, how many people have the mind flayers infected? Hundreds? Thousands?",1
+5990,Finally. Time to see the one controlling these parasites.,1
+5991,"Wait, what?",0
+5992,Well that was wonderful!,1
+5993,I'm sorry? You want to be bitten?,1
+5994,Then how do I make them stop? What do I do?,0
+5995,"Well, I could do worse.",1
+5996,"I may not have the moral high ground when it comes to betraying trust, but right now, I see everything I've been trying to escape in you.",1
+5997,To penetrate the Hells? This is unusual.,0
+5998,Try to sneak away.,1
+5999,"Darling, I've had a sudden change of heart!",1
+6000,"Well, I'm flattered you care enough about me to have doubts... but we both know where your heart truly lies.",0
+6001,I want to know what the world sees when it looks at me. What you see.,1
+6002,"Can you feel that? The dark, it's... hungry. Best watch the shadows.",1
+6003,"Nothing escapes the Blade of [LORE]' keen senses, I see.",1
+6004,"Well, may the Blade of [LORE] fight evil on his own time, then. And may he smite only the most deservingest of vermin.",0
+6005,"Not now, not ever.",1
+6006,Oh I don't know. It might be worth it.,1
+6007,"He has seen my people. And where we find githyanki, we will find their [LORE].",0
+6008,"'Live, but only if you live free' - Gith's plea to us all. I will know my prince. This is my path.",0
+6009,The kith'rak is a traitor. He would deny the queen's protocol and slay his own children.,0
+6010,"So [NAME], things seem to be getting serious with you two. Do you have pet names for each other yet?",1
+6011,My time is yours. What do you need?,0
+6012,'Death-dark' doesn't sound very inviting. Can't say I fancy our chances without freeing Nere and getting that Moonlantern.,0
+6013,I wouldn't worry. We're better off without him.,1
+6014,Excuse me? After everything you said before?,1
+6015,You can't tell me that doesn't sound fun.,1
+6016,To the inquisitor at the [LORE]. The zaith'isk's failure must be reported.,0
+6017,I've tried to tell you - I'm not what you think I am. I'm - ngh!,0
+6018,Damn. Now there's something I never thought I'd see. Brutal.,0
+6019,My entire clutch battled beholders deep within the Eye of the Sky.,0
+6020,"But failing any of those, I will always settle for shallow praise.",1
+6021,I'll be good. I promise.,1
+6022,"Now I trust you won't give in to your more predatory instincts while you're here, shall you?",0
+6023,"Now, as much as I relish standing around and saying all my favourite lines at you, I'd much rather we got to experience each others' full portfolio of talents once again.",1
+6024,Don't lie to me! I know exactly what this was.,1
+6025,I'll see you later.,1
+6026,"But with all the effort we've put into wanton brutality, don't you think that we could be more?",1
+6027,"Your loss, I fear.",0
+6028,Oh... of course.,0
+6029,You idiot. What have you done?,1
+6030,I really thought there was more to you. That you were better than other people.,1
+6031,I have not failed to notice. I truly do not deserve such loyal companionship.,0
+6032,"If this is the state of their camp, how bad must 'the pits' be?",1
+6033,I just need some time to myself.,1
+6034,"A warrior of your talents does not need looking after. You only need the next battle, then the next, then the next.",0
+6035,Wrench the Orphic Hammer from [NAME]'s grasp and we can free the Prince of the Comet.,0
+6036,"Good question. And easy enough, in my case. I'm afraid of dying with regrets. Of living small and giving up the ghost before I've done what I came here to do.",0
+6037,"Do not think, [NAME]. Act.",0
+6038,And never forget it.,0
+6039,That can't be. It wasn't - it couldn't have been. I only wished to prove myself worthy. I had no idea...,0
+6040,Maybe you're right. But the whispers won't stop.,0
+6041,Where are you? Show yourself!,1
+6042,Let's just... take things in as they come.,0
+6043,Gods above. Would it kill you to dispense a compliment?,1
+6044,"And no tadpoles, dragons, marauding goblins, or anything like that. Something about you.",0
+6045,"And I do mean sex, to be clear. We've been waiting long enough.",1
+6046,"Well, it can be true, if only for tonight.",1
+6047,I might need you to be more specific there. Just one artefact will suffice.,0
+6048,Attack.,1
+6049,A lot of the little things... they're lost to me right now.,0
+6050,"When I come near, your odour alone is enough to make my neck sweat and my hairs stand on end.",0
+6051,Do you?,0
+6052,It's not like I've been keeping a list of charges to throw at you. There's just... moments.,0
+6053,"[LORE], eh? Goddess of blackest night and the most melancholy souls... I suspected there was more to your secrecy than met the eye.",0
+6054,"Oh come on, don't be like that.",1
+6055,Take your leave - you have someone you really want to touch.,0
+6056,"If the cure's in [LORE], we should go, Nere and his lantern be damned. After all, 'shadows' will be the least of our worries if we start to turn.",1
+6057,"Well, well, excuse me while I die of a broken heart.",1
+6058,Tsk'va. [NAME] is fallen!,0
+6059,"I appreciate the enthusiasm, but I'm not sure this is the time or the place.",1
+6060,It was just what I needed.,0
+6061,It's taking everything I have not to grind your rotten carcass to dust.,1
+6062,"Best to rest now, while we still can. Who knows what's waiting in [LORE].",1
+6063,He left. Didn't say why.,1
+6064,"That didn't hurt, did it?",0
+6065,And yet here we stand. We're either very clever or very lucky.,1
+6066,"Slippery little bugger, isn't he? He'll be looking for somewhere safe - somewhere where the shadows are nice and strong.",1
+6067,You can certainly try.,0
+6068,"So loyal, so beguiled, they were blind to his treason.",0
+6069,Sure it's not the hellfire?,0
+6070,Hello? Over here!,1
+6071,"A map to the [LORE] - as if I'd forgotten my duty. It seems, however, that you have.",0
+6072,Protocol is clear. I will be purified.,0
+6073,"It doesn't do to keep a wizard waiting, especially one of [NAME]'s reputation. Not to mention appetite. We should join him in camp at the first opportunity.",0
+6074,...I like it. To victory.,0
+6075,I suppose so. Celebration's over - time to pick up the trail again.,0
+6076,Still though - not everyone wishes for a dead bird or mouse to be laid on their bedroll as a gift.,0
+6077,What else do I do? My head is splitting open. I can't leave. I can't!,0
+6078,"Oh pardon, I didn't want to inconvenience you with my age-old curse.",1
+6079,"Lend me your strength, my Lady of Loss, for the battles yet to come.",0
+6080,I'd better get some beauty sleep. It seems I need it if I'm to catch up with the competition.,1
+6081,I'm in two minds - and frankly don't care a great deal. Either decision is fine by me.,0
+6082,"We'd better. Running out of days, aren't we?",0
+6083,Holy shit. An orthon. Powerful devils - I wouldn't get on their bad side without a good reason.,0
+6084,It does sound divine. You'll have to catch me up on all the gory details later.,1
+6085,Trading some whelp we just met for impossible power? It's a fine deal.,1
+6086,"[LORE] machinery. Cold as the Sea of Night, alien as time to the Astral Plane. Avert your eyes, close your mind.",0
+6087,Afterwards you felt empty? Alone? Ashamed?,1
+6088,"I think I know a thing or two about persistent curses, thank you.",1
+6089,"I gave my return to [LORE] a lot of thought. I never pictured this, though.",1
+6090,Sound shrooms. Snake druids take note.,0
+6091,Look at the thing... A few more tastes of its own medicine and it'll burst.,0
+6092,Steel and iron may be no match for him. But a githyanki knight's silver sword would pierce him through - even amid the fires of [LORE].,0
+6093,"I... I don't know if I should believe you, but I do.",1
+6094,There you are! My friend.,1
+6095,Still. You're nice too.,1
+6096,You can't be serious? This is a howling wasteland!,1
+6097,"Odd that you're fighting [NAME] again, only this time with a warrior of Lady [LORE] at your side.",0
+6098,"All right, if you say so.",1
+6099,A welcome face. How can I help?,0
+6100,All that remains is to return to the Astral Prism and break [NAME] free.,0
+6101,"Every time I heard the Tieflings cry, I remembered how you sounded crying for me.",1
+6102,"I will ride a red dragon. I will wield the sword. And I will conquer every layer of Hell, should my Queen command it.",0
+6103,Rushed off this morning. He probably remembered an overdue book.,1
+6104,I do. I have a proposal for you.,1
+6105,"That's just the thing - if we control the parasites, then we can order them not to change us. All the power with none of the tentacles.",1
+6106,Perhaps. I need to think about it.,1
+6107,"[NAME] was clearly interested. There's not many who could match his charm, when he sets his mind to it...",0
+6108,"You seem to have fared well enough without me, [NAME]. You look positively prosperous.",0
+6109,You speak true! And now I'll claim my reward for my labours escaping the evil archdevil: you.,0
+6110,Please say yes.,0
+6111,Been a long time since someone stuck their neck out for me like that.,0
+6112,"Yes, exactly!",1
+6113,Thanks - I'll try to find some right away.,0
+6114,Hello again.,1
+6115,"Just once, I'd like to find a village that hasn't been plundered and destroyed.",1
+6116,How dare you! I thought we had something special.,1
+6117,Yet even a feared kith'rak could not break your spirit. Yes - you may be of considerable use.,0
+6118,"A duo of your finest gruel, please. And two glasses of...",0
+6119,"You know, I've been catching myself smiling more lately. I think that's your fault.",0
+6120,Better to illuminate one's darkest depths early on in any promising relationship. Less chance of drowning in them later on. Thank you for telling me.,0
+6121,I will sit astride one. It is only a matter of time.,0
+6122,"I'd pray that she'll be in a forgiving mood, if she weren't the one I'd be praying to.",0
+6123,Observant.,1
+6124,"This is meant to be flattery, not poetry. Just tell me I'm beautiful and we can call it a day.",1
+6125,I get it. I didn't mean to overstep. There's just so much I want to do in the little time I have left.,0
+6126,"[NAME]. You're very beautiful, you know. I might even kiss you if I valued my life a little less.",0
+6127,"You know, it does. There's always a bit of a veil about you - I guess it's the magic, but there's something else, too. Something I want to discover first-hand.",0
+6128,"Very good! Break out that lute, bard - I'm in the mood for a song.",0
+6129,"Drinking it wouldn't kill me, but it would not be pleasant.",1
+6130,It could be infinitely worse. We seem to be rather good at killing things.,1
+6131,Perhaps.,1
+6132,No! What did you do?!,1
+6133,It was selfish. It was you not thinking about anyone but yourself. And that's a feeling I know all too well.,1
+6134,- and glowing with such psionic force that he and his red dragon blazed a trail through the skies. A lethal comet careening towards our people.,0
+6135,"Well, looks like we've got the mutual respect secured. Next stop: friends.",0
+6136,"Funny. And what do you see, exactly?",1
+6137,Bashful come the light of day?,0
+6138,"Well, some explosives would certainly help us free Thulla's friends. They might even survive the blast.",1
+6139,"Fucking Blade of [LORE]! He's supposed to hunt monsters, not... not me.",0
+6140,"Hmm. Well, I suppose I can't fault you there.",1
+6141,But you can trust me. Of course you can - we're a team!,1
+6142,"Yes, that's why I'm mocking you - to keep our spirits up. No other reason...",1
+6143,"You can promise me the heavens, it doesn't change the choice you already made.",1
+6144,Finally. Let's have some fun.,1
+6145,"You're not going to let him talk to you like that, are you?",1
+6146,"Oh, thank goodness. I was worried I'd have to get involved. Now let's keep our hands to ourselves, hmm?",1
+6147,I knew I was right about you. It's so good to find a kindred spirit.,1
+6148,"I was thinking about a warm fire and charming company, actually.",1
+6149,"Now, well - you've earned my respect, and more still. You've proven your wits. You are efficient and dominant, in and out of battle.",0
+6150,[NAME]... were there ever wolves in these woods?,0
+6151,I thought you were going to kiss me. I wanted you to kiss me.,0
+6152,Looking at something?,1
+6153,You are terrifying. I love it so much.,0
+6154,"All right, just keep it down. We're conspicuous enough without your hyena call.",1
+6155,Hrath ajak - a technique known to few outside [LORE]. Shall I teach you?,0
+6156,"You're entitled to find pleasure wherever you choose, but it would have been decent of you to talk to me before straying.",0
+6157,"Ugh, I have to say I'm feeling rather worn out lately. Curious...",0
+6158,Well would you look at that. The forge can't be far now.,1
+6159,That means going after the things I love. Including you.,0
+6160,"If they make it. They're slow, vulnerable. Half or more will die long before Basilisk Gate.",0
+6161,"I'm not one to placate a devil, but the last thing we need is an orthon for an enemy. Fought one once, and my back has never been the same.",0
+6162,It'll have to wait until later.,0
+6163,You'd truly end things with [NAME] to be with me...?,0
+6164,"Oh, here we go.",0
+6165,A map to a githyanki [LORE]. Our cure is nestled in the mountains.,0
+6166,"Should you be fortunate, you may see [LORE] [LORE] tumble past.",0
+6167,That orb seems powerful. What can it do once it's extracted?,1
+6168,"You're here. Just like it told me you'd be, gith.",0
+6169,"Perhaps I'm not conveying the urgency of the situation. It's incredibly, world-shatteringly important you give me a suitable artefact. Please.",0
+6170,So much for thinking you had ambition.,1
+6171,"On this, you have my word.",0
+6172,"Clingy little shit, this [LORE]. And She wants to meet...",1
+6173,"As long as I pay there will peace. But should I ever stop, along comes a war.",0
+6174,So... it seems you were having fun.,1
+6175,Give me a beat to run ahead - I want to make sure everything's absolutely perfect. See you there!,0
+6176,"You know, I feel a connection between us. Like we're two souls walking the same path.",1
+6177,He killed [LORE]'s faithful? Then he's due our congratulations before we butcher him.,0
+6178,"Really? I liked him. Dedicated, but not fanatical. Bet that eye had a good story behind it, too.",0
+6179,Show me your ways.,0
+6180,"I know, isn't it wonderful? Endless opportunities for mischief.",1
+6181,You're sweet.,0
+6182,It must be at hand - the kith'rak had come seeking it.,0
+6183,Every step we walk trails blood. Killing is an instinct for us. I respect you for that.,1
+6184,"I am what I must be, say what I must be, to survive every beast I face and every wound I bear.",0
+6185,"I just want to be with you, however you like. You're in control.",0
+6186,"Anything for you, darling.",1
+6187,True! Then let's say you... brought me to my knees.,0
+6188,"No, this place feels all too '[LORE]'y for me.",1
+6189,"True, we're acting out of desperation. Let's just be careful - any potential cure is useless if our heads are parted from our shoulders beforehand.",0
+6190,What do you know of infernal machinery?,0
+6191,I... I suppose you have a point.,1
+6192,"So I was thinking, what would be the right thing to do when we get to [LORE] Towers? When we come face-to-face with whoever is controlling the parasites in our heads.",1
+6193,"Hmm. Partially. On the one hand, you're dangerous temptation itself. On the other, there's something very frank about you. Something familiar.",0
+6194,"Aw. Well, if you ever want to learn, I'd love to take you to a little pond I know outside the city. Shallow, safe, and I'd be there to help you float.",0
+6195,"Now, was there anything else?",1
+6196,"Oh, I wouldn't actually leave. After all, where would you be without me?",1
+6197,Goblins are such vile little parasites.,1
+6198,"Excellent. The less time I have to spend with these underdwarves, the better. Present company excluded, of course.",1
+6199,No. I'm where I need to be.,0
+6200,You've proven me wrong at every turn. You are efficient. Dominant. Courageous.,0
+6201,You're being held up by a snack. Leave the rodent and let's look around.,1
+6202,"I can't say, it just smells wrong. Unnatural.",1
+6203,I can only imagine what I could do were I to adopt the biology of a mind flayer...,0
+6204,"Ah, the legend lives. I figured you'd show up eventually.",0
+6205,You must have an extraordinary affinity for the darkness. I'm jealous.,0
+6206,"So there's been a mind flayer inside the artefact - or Astral Prism - the whole time we've had it...? Sounds like utter madness, even though I've seen it with my own eyes...",0
+6207,Careful. I'd hate to spoil the moment by stabbing you.,0
+6208,Well. Yes you did.,0
+6209,"Heh, I did! And you remembered.",0
+6210,We're looking to get rid of these parasites for good - and ruin some bastards' days while we're at it. Sounds like your kind of venture.,0
+6211,"[NAME] is not githyanki. He is a [LORE] puppet cloaked in githyanki skin, and the most powerful mind-master known to my people.",0
+6212,"I'm glad to see you're so well-stocked on suitable relics, but I only need one.",0
+6213,"Very well, have it your way. To friendship.",0
+6214,"Her gifts have their uses, but she still leaves the hard work to you.",0
+6215,"They're doing a piss poor job, then.",1
+6216,"Whoever's waiting for us at [LORE] Towers controls it all. But if we can take that control from them, imagine the power we'd wield.",1
+6217,"You might be your own greatest fear, but you're your own greatest strength, too. I see that every time I look at you.",0
+6218,You can do better. What else?,1
+6219,"Whatever you need, you have only to ask.",0
+6220,She rushed off this morning. Wouldn't say why.,1
+6221,[LORE] won't be the one issuing the orders for much longer. She'll know exactly who's coming for her.,0
+6222,"A quiet evening, for once. Perfect for two people who'd like to take some time to themselves, if you catch my meaning.",1
+6223,"Hmm. Ask me a question, maybe. A getting-to-know-you type question.",0
+6224,Sometimes I wonder if I should just let the tadpole dictate my love life. Did you want something?,0
+6225,"The Astral Prison contains not one, but two atrocities. They will use you and abuse you at every opportunity.",0
+6226,"Yet the Prince of the Comet's been with us, subdued by that repugnant illithid.",0
+6227,I suppose we didn't. Another life perhaps.,0
+6228,"These markings - tir'su script, scratched in the ground. As I expected: the [LORE] must be nestled somewhere in these mountains.",0
+6229,"I have drunk. Not alcohol, of course. A bear.",1
+6230,Here. Place your hand over my heart. Let me show you.,0
+6231,"How many people are infected with them, do you think? Hundreds? Thousands?",1
+6232,"[LORE] writing. Every word a wheel, every letter a spoke.",0
+6233,Impossible. [NAME]'s utterly devoted to her.,0
+6234,Hmm. Baldurian seafood stew. No thank you. What do you think you'll have?,0
+6235,Although I should probably get dressed first...,1
+6236,"Most unhelpful. In that case, I shall have to seek my own salvation. Elsewhere.",0
+6237,"It brings me closer to Lady [LORE]. One day, all of our eyes will feast on her endless darkness.",0
+6238,"If you say so. You're the conduit for raw, cosmic power after all.",1
+6239,I can't blame them. You're delicious.,1
+6240,"I'm... not sure, honestly. It's been a couple of hundred years.",1
+6241,"The prince is a [LORE] puppet cloaked in githyanki skin, and the most powerful mind-master known to my people.",0
+6242,"Listen close - the Emperor spoke only in half-truths. For you to know the tale of [NAME], you must know the tale of Gith, and of [LORE].",0
+6243,"You look drained, and I know it wasn't me. Is the plant bothering you?",1
+6244,"Oh, I certainly can, it would be my pleasure.",1
+6245,It would cause too much noise during my nighttime... exertions. I do not wish to alert foes of our location.,0
+6246,Friends? What do you mean?,0
+6247,I suppose a little 'me time' at camp wouldn't go amiss. Fetch me whenever you need me - and mind yourself out there.,0
+6248,"Still haven't lost it, after all these years. Thanks, [NAME].",0
+6249,"If the githyanki are to be free, the Prince of the Comet must lead the way.",0
+6250,"I don't know the exact magnitude of the eruption, but given my studies of [LORE] magic, I'd say even a fragment as small as the one I carry...",0
+6251,"Did you see, at the mountain pass crossroads?",0
+6252,Say you'll go. My treat.,0
+6253,"Well of course it meant nothing! She's a devil, she's hardly going to fall in love.",1
+6254,"Chk - be wary of false promises. The missing druid - [NAME], was it? He may be talented, but only a githyanki zaith'isk can cleanse an embedded tadpole.",0
+6255,She's going to be disappointed. You've no intention of dying.,0
+6256,"I don't care what's in every mind flayer colony, [NAME] - nobody does. Except you.",1
+6257,That's certainly a possibility.,0
+6258,"Please, you have to forgive me.",1
+6259,She rushed off this morning. Probably some infernal business.,1
+6260,It's taking all my will not to take your head in her place.,0
+6261,Is this the Moonlantern we've heard so much about?,1
+6262,Preening in the looking glass? Petty vanity? Of course I miss it.,1
+6263,"In all honesty, it is a shame. That time was special to me. I've gotten on my back ten thousand times or more, and forgotten half of them.",1
+6264,"Besides, I think it suits my bone structure.",0
+6265,Another tentacled freak? What in the hells is this?,1
+6266,"Still, I see no harm in learning what we can about this 'Nightsong'. And, if we manage to find it, the harm will be all Ketheric's. So, well worth indulging our curiosity.",0
+6267,I'm listening.,0
+6268,"The Elfsong Tavern used to serve excellent calamari. Mind you, that was two hundred years ago...",1
+6269,"Fine, I'll go. But do me one favour: remember this moment.",1
+6270,"I rather thought I was a little slow this time. Usually, they're begging me to drain them on the first night.",1
+6271,So - bear with me.,0
+6272,"I guess it shall remain a mystery, now and forevermore.",1
+6273,There. See? Perfectly in hand. I don't know what you were so tweaked about.,0
+6274,"Your enterprising approach to my problem is most encouraging, but it is a delicate process to keep my condition stable.",0
+6275,I've never even seen this face. Not since it grew fangs and my eyes turned red.,1
+6276,"But [NAME] fed me rats and bugs. And when you're used to drinking from a sewer, even plonk is a marked improvement.",1
+6277,"Strange little beast. I would've made short work of it, once.",1
+6278,And you know what? That feels good.,0
+6279,Well. I hope I'm not interrupting.,1
+6280,Don't laugh... but I'm not quite sure I have anything to share.,0
+6281,The Karsite [LORE].,0
+6282,I still need you.,1
+6283,"Leave the corpses be, let the maggots feast. Our betrayers deserve no better.",0
+6284,I love you.,1
+6285,...Excuse me.,1
+6286,"Now, now, children - let's not lose our heads. Figuratively or literally.",1
+6287,"Come, let's cut the kid some slack, shall we? She didn't deserve this madcap spectacle as far as I'm concerned.",0
+6288,"Just to remind you, I'm merely a spawn. It won't count.",1
+6289,"Oh, it's everywhere. You ruined a perfectly good snack.",1
+6290,"[NAME] will be pleased with our progress. Come, to the underground. We must show him the Orphic Hammer.",0
+6291,"Oh, pardon. I'll leave you to drop dead in your own time, then.",1
+6292,[NAME] - Gith's only son. He lives.,0
+6293,Some day that soft heart of yours is going to be torn out of your chest.,1
+6294,This is your target? I was expecting a little more from a devil.,1
+6295,I have not failed you yet and I have no intentions of it now. I don't need you to believe me for it to be true.,0
+6296,"[NAME], you are a man of great vigour. Why have you not sought a mate any of these nights we have camped?",0
+6297,"I've half a mind to tear your limbs off, one by one. By Mother Gith's silver sword, what were you thinking?",0
+6298,"You don't seem like a leader, come back when the one in charge is with you.",1
+6299,"You hear me? You're all I could ever ask for. I love you. And I know that whatever else this city will throw at us, we can handle it.",0
+6300,"I mean - I assume there's some device controlling these things, so we find that, murder some people, and...",1
+6301,[NAME] can disrupt a [LORE] hivemind. One talent of many that drove the illithids to enthral him.,0
+6302,"[NAME] worked on it from dusk until dawn, all with an ancient blade he called his 'needle'. Cutting and tearing, starting over if I screamed or winced too much.",1
+6303,"My old - well, a long time ago, someone carved some runes into my back. I'd rather like to know what they say.",1
+6304,"Sounds like the shadow curse. We must be getting close to [LORE]. Perhaps we should seek out this Nere while we can, though.",0
+6305,[LORE]. Your head will make a fine trophy for my queen!,0
+6306,"Such a strong word. We have our differences, but we don't have to, do we?",1
+6307,Broken trash. It's just full of dust.,1
+6308,"Let's leave it there, shall we? It's been a long day and I've had all the compliments I can take.",1
+6309,"And yet, there's too much a few answers could undo...",0
+6310,And she cannot reward me if I hand the empire to the illithid thrall called [NAME].,0
+6311,"What's so funny? You haven't got some laughing curse, have you?",1
+6312,"I get it. I can't speak for [LORE], but I'll always know who you are. The bravest, fiercest, most gorgeous woman in all the Realms.",0
+6313,"I've had a pupil or two, but never for very long. Their ineptitudes tend to... irk me.",0
+6314,"Provoke me, and I won't hesitate to join them.",0
+6315,"Astonishing, truly.",0
+6316,"If you want 'healthy' advice, go talk to a druid. I'm just telling you what works.",1
+6317,"If I recall correctly, the Waterdhavian Dictionary of the Common Tongue of [LORE] defines it as an adverb that conveys the meaning of 'it may be that', or 'possibly'.",0
+6318,"I haven't set foot in a graveyard since I became a spawn, thank you. Vampires are nothing like those other undead.",1
+6319,"I'm amazed you managed to keep your mind clear enough to fight, I've been thinking about our last night together ceaselessly.",1
+6320,"I'll remain by your side, but as an ally and nothing more. Keep testing my patience, and I'll leave for good, tadpole be damned.",0
+6321,You and I both know the aid a powerful sage could bring us.,0
+6322,Because those with power can do whatever the hell they want.,1
+6323,"Oh don't be such a pill, darling. We're just having a little fun.",1
+6324,"Oh, she probably wandered off to kill something adorable.",1
+6325,I am Gith's child. I bend to [LORE] no longer.,0
+6326,"You see, no matter how powerful a wizard we mortals can become, we never scratch more than the surface of the [LORE].",0
+6327,Care to share any of [NAME]'s weaknesses? Or would it take too long to go through them all?,1
+6328,"My old - well, a long time ago, someone carved infernal runes into my back. They are a fragment of a contract. I'd like to know what the full contract says.",1
+6329,Doors can be unsealed. Just give us the key and we'll show ourselves in.,1
+6330,Heroes didn't save me from [NAME]: mind flayers did.,1
+6331,"Don't worry, we're all friends under the [LORE]. I won't bite.",1
+6332,"But you handled it, and you handled it well!",0
+6333,Are you actually asking me to do this? Trading me for some potion?,1
+6334,Your goddess calls. Serve her or denounce her as you will - but you cannot ignore her.,0
+6335,And they're not just goblin trash - there are powerful people in the worms' thrall.,1
+6336,How about if I said these little words... Everyone's favourite...,1
+6337,"Oh, that sounds like fun.",1
+6338,I'm afraid so. Maybe he would've listened if we'd reasoned with him a little longer. Or maybe we should've just outrun him. I don't know.,0
+6339,It might be useful. Who knows?,1
+6340,Right. Well. Glad we got that out of the way.,1
+6341,What are you talking about? My skin isn't... is it?,1
+6342,"Oh. I'd hoped for a little more enthusiasm. Next time, perhaps. The [LORE] always needs more offerings...",0
+6343,Right. 'Friendship'.,0
+6344,Let me get one last look at you in case the brain bug takes us in the night. There. Got it.,0
+6345,"If I must, I must.",0
+6346,[LORE]'s elbow! We truly are doomed.,0
+6347,Rest where? I can't leave. The whispers won't let me leave.,0
+6348,Bring me back... cast the spell... utmost... importance...,0
+6349,I can't recall the last time I shared so much with someone - maybe I never did before. It meant a lot to me. You mean a lot to me.,0
+6350,"Isn't it? Imagine, the entire cult under our thumb.",1
+6351,"You're not versed in magic, are you?",0
+6352,I don't answer to you - move along.,0
+6353,An all-too-familiar tale. I refuse to believe we cannot alter the ending.,0
+6354,"Give it up already, I'm not the monster you think I am.",0
+6355,What?!,1
+6356,I don't pay compliments. I only say what is true.,0
+6357,That was great. The food and the company.,0
+6358,"To choose [NAME] over, well, anyone... It's certainly a brave decision. One might hazard to say reckless. Stupid. Fatal...",0
+6359,"Oh that's easy. During year two of my fabulous adventure in celibacy in [LORE], I once got so, erm, pent up, I burnt down my field tent.",0
+6360,Excellent idea. I'll be there bright and early tomorrow.,0
+6361,"Whatever it was, I thoroughly enjoyed it.",1
+6362,"This is my only opportunity to learn the truth. About the Crown, the orb, all of it. Why try to keep me from it?",0
+6363,"If you'd prefer to rely on beginner's luck than my myriad experiences in studying such magics, who am I to judge?",0
+6364,Good. I was just starting to miss the sound of your voice.,0
+6365,The Astral Plane would be first to fall. The others would soon follow.,0
+6366,"Look, I'm not a 'details' person, all right? But turning up and causing chaos has worked for us so far.",1
+6367,Not half as sweet as when I tasted you.,1
+6368,Yes.,1
+6369,"But what's done is done, so how about we stop talking about it and just get on with things?",1
+6370,"...Right. I, um...",1
+6371,"The same something that's kept us from turning into mind flayers, no doubt.",1
+6372,You treacherous little worm!,1
+6373,I like this bloodlust look on you. Very flattering.,1
+6374,Fine with me.,0
+6375,"A little too clever, if you ask me. Watch out for traps.",1
+6376,"Honestly, I didn't know you had it in you. A dark destroyer in our midsts.",0
+6377,I gave you my answer.,1
+6378,Our current [LORE] has claimed undeath and reigned for a thousand years.,0
+6379,Do you mind? I need a moment.,1
+6380,"Maybe this is how the squiddie fuckers get you. They put a pep in your step, then burst out of your skull when you least expect it.",0
+6381,The only benefit to a mirror when you have my condition.,1
+6382,[NAME] can step aside.,0
+6383,I truly wouldn't have faulted you if you wanted [NAME]. Those arms are built to sweep someone off their feet.,0
+6384,It was a mistake. You didn't invite me!,1
+6385,Ah. This place never changes.,1
+6386,They gave me a gift: the strength to take my own freedom. I'm embracing this power - you should too.,1
+6387,"I - perhaps I should have. I'm not exactly used to asking for help and being met with, well... help.",1
+6388,Agh! It's hot - gods - it's burning!,1
+6389,Don't flatter yourself.,1
+6390,"My old - well, a long time ago someone carved infernal runes into my back. They are a fragment of a contract. I'd like to know what the full contract says.",1
+6391,"All right, we'll put this behind us. Just let's not do it again, hmm?",1
+6392,Ignot. Look at that. No fire.,0
+6393,"I am, it's hard not to with you.",1
+6394,I'm not sure. I feel like I saw the heart of you from the very beginning. And I've had a piece of you with me ever since.,0
+6395,"- oh, you meant 'be kinder'? Pet bunnies, that sort of thing?",1
+6396,"Well... 'works' might be putting it a little strong, but... makes it feel less terrible, at least.",1
+6397,"Nothing big or terrible, just a small little detail about me that hasn't come up naturally.",1
+6398,"Oh, you're back.",0
+6399,"Done, nice and neat. Now, let's report to the lovely Z'rell.",1
+6400,"So, what was it like? Tell me everything.",1

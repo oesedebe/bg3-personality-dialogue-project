@@ -1,3 +1,31 @@
-.DS_Store
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
 .ipynb_checkpoints/
 **/.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets and local config
+.env
+*.key
+
+# Raw game data: don't redistribute the fan archive; link to it in the README
+data/raw/
+
+# Model artifacts and experiment logs
+checkpoints/
+outputs/
+runs/
+wandb/
+*.pt
+*.pth
+*.bin
+*.safetensors
