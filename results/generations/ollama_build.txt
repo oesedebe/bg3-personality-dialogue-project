@@ -1,0 +1,22 @@
+NAME         ID              SIZE      MODIFIED       
+gemma2:9b    ff02c3702f32    5.4 GB    19 minutes ago    
+ollama version is 0.40.6
+  Model
+    architecture        gemma2    
+    parameters          9.2B      
+    context length      8192      
+    embedding length    3584      
+    quantization        Q4_0      
+
+  Capabilities
+    completion    
+
+  Parameters
+    stop    "<start_of_turn>"    
+    stop    "<end_of_turn>"      
+
+  License
+    Gemma Terms of Use                  
+    Last modified: February 21, 2024    
+    ...                                 
+

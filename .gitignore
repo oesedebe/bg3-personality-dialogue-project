@@ -20,6 +20,12 @@ __pycache__/
 # Raw game data: don't redistribute the fan archive; link to it in the README
 data/raw/
 
+# Scratchpad
+scratch/*
+
+# Model downloads
+vendor/*
+
 # Model artifacts and experiment logs
 checkpoints/
 outputs/

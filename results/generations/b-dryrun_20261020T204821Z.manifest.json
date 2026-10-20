@@ -1,0 +1,18 @@
+{
+  "run_id": "b-dryrun_20261020T204821Z",
+  "source": "b-dryrun",
+  "provider_host": "localhost:11434",
+  "model": "gemma2:9b",
+  "decoding": {
+    "temperature": 0,
+    "max_tokens": 80,
+    "seed": 0
+  },
+  "template": "You are writing dialogue for a video game character.\n\nCharacter personality:\n{personality}\n\nScenario:\n{scenario}\n\nThe player says: \"{player_line}\"\n\nWrite Astarion's reply as a single line of dialogue, in his own voice. Output only the line itself, with no quotation marks, narration, or stage directions.",
+  "personality_file": "src/generation/prompts/source_b.txt",
+  "personality_sha256": "674ea651cdd7514d915577231589f48e9ab6089a3a99129686ab2aa6c7165224",
+  "scenarios_file": "data/scenarios/scenarios.csv",
+  "scenarios_sha256": "9a029845da217dd1269a39979ae935bbcc95715a0dad388d6e3554d09cedf3be",
+  "python": "3.14.3",
+  "openai_sdk": "3.35.1"
+}
