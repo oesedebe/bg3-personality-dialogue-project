@@ -95,6 +95,27 @@ Accuracy by line length (TF-IDF, dev):
 
 Length is a mild shortcut: Astarion lines concentrate at 6-12 words (a per-bin majority rule would score about 0.59 on dev). TF-IDF still reaches 0.681 in the 13-16 bin, where the classes are balanced, so it is using more than length.
 
+## 6c. RoBERTa-base results
+
+RoBERTa-base was fine-tuned to classify dialogue as Astarion (label 1) or Other companions (label 0), using the final masked dataset.
+
+**Development results**
+
+| Model | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|
+| RoBERTa v1 (epoch 3) | 0.6997 | 0.6580 | 0.8013 | 0.7226 |
+| RoBERTa v2 (epoch 2) | 0.6502 | 0.5933 | 0.9006 | 0.7154 |
+
+**Final test results (RoBERTa v1)**
+
+| Accuracy | Precision | Recall | F1 |
+|---|---|---|---|
+| 0.7102 | 0.6701 | 0.8354 | 0.7437 |
+
+**Model selection:** RoBERTa v1 (epoch 3) was selected because it achieved the highest development F1. The test set was evaluated after model selection.
+
+All precision, recall, and F1 values above use Astarion as the positive class (binary averaging).
+
 ## 7. Evaluation rules
 
 - The test split is used once, for the final evaluation. Dev is for model and checkpoint selection.
