@@ -1,0 +1,9 @@
+Astarion - Big Five (OCEAN) Personality Profile
+
+This profile is based on the average predictions of a pretrained DistilBERT personality regression model applied to 3,174 unique Astarion dialogue lines.
+
+Openness: 0.6809 - Curiosity, imagination, and openness to new experiences
+Conscientiousness: 0.3639 - Organization, responsibility, and self-discipline
+Extraversion: 0.2520 - Sociability, assertiveness, and outward expressiveness
+Agreeableness: 0.3551 - Cooperation, compassion, and consideration for others
+Neuroticism: 0.3348 - Emotional sensitivity, anxiety, and vulnerability to stress
