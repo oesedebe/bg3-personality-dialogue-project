@@ -1,0 +1,293 @@
+id,line_clean,self_description,motivations_values,fears_vulnerabilities,self_explanation,emotion,n_core,total,cues,picked_for,rated_by
+12,"I couldn't make out much the first time I tried, but I recognised that jagged Hells-script. Hence, approaching Raphael.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I couldn't,theme:fears_vulnerabilities,one
+13,"I don't think they'd volunteer, of course, but it doesn't make me any less curious.",0,0,0,0,0,0,0,,random_no_cue,one+two
+17,I don't think I want you to think of me in terms of sex.,0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,one
+42,We delivered the devil. Now I want what I'm owed - we had a deal.,1,2,0,0,0,2,3,self_description:weak:I'm; motivations_values:strong:I want,theme:motivations_values; multi,one
+58,"As for me, I'm going to drink until I know I won't hear you grunting in the bushes.",1,2,0,0,0,2,3,self_description:weak:I'm; motivations_values:strong:I won't,theme:motivations_values; multi,two
+67,Does... does that count as us killing him? That had better count.,0,0,0,0,0,0,0,,random_no_cue,one
+68,It's not because... you know... we haven't... in a while?,0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,two
+74,"What's not to like? We kill some horrible beastie, and I get what I want in return. Everyone's happy.",0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,two
+100,"Swear you'll look after me, and perhaps I won't need to go poking around with my knife.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,two
+113,"I mean, I hate to judge the proverbial book, but that oaf may be all cover and no pages.",0,0,0,0,1,0,1,emotion:weak:I hate,theme:emotion,one+two
+131,"Even if I wanted to walk away from all of this, I can't. Cazador won't let me.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+143,I did not go to the Hells and back because I like his company - if anyone has to make the sacrifice it should be him.,0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,one+two
+162,"I'm not easily impressed by people, but you're stronger than I gave you credit for.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+179,Perhaps you got the wrong idea. I never slept with you for pleasure alone. Couldn't you tell?,0,0,1,2,0,2,3,fears_vulnerabilities:weak:alone; self_explanation:strong:I never,theme:fears_vulnerabilities; theme:self_explanation,two
+185,I knew he wouldn't leave me alone even when I was just another wretched toy for him to play with.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,one
+187,"Much as it pains me, you do have a point. Our odds are still better together.",0,0,0,0,0,0,0,,random_no_cue,two
+196,"Of course, being dead doesn't stop everyone in their tracks. But hopefully it's somewhere quiet, decaying peacefully.",0,0,0,0,0,0,0,,random_no_cue,one
+206,I need to deal with Cazador while I still have any kind of advantage over him.,0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,two
+227,"No, that's the thing. I can't quite figure them out.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,two
+261,I hate it. This is awful.,0,0,0,0,1,0,1,emotion:weak:I hate,theme:emotion,one
+274,"Good for you. As for me, I'm going to drink until I'm sure I won't hear you grunting in the bushes.",1,2,0,0,0,2,3,self_description:weak:I'm; motivations_values:strong:I won't,theme:motivations_values; multi,one
+280,I'm not sure if I feel worse for them or the creatures of the Underdark. But at least they're free.,2,1,0,0,1,2,4,self_description:strong:I'm not; self_description:weak:I'm; motivations_values:weak:free; emotion:weak:I feel,theme:self_description; theme:emotion; multi,one
+297,"I know, can you imagine the noise? This is much more peaceful.",0,0,0,0,0,0,0,,random_no_cue,two
+305,He captured me a long time ago. Insisted I call him 'master' - I only escaped when the mind flayers snatched me away from him.,0,0,0,2,0,1,2,self_explanation:strong:I only,theme:self_explanation,one+two
+311,"It's none of my business, of course. I wouldn't want to intrude.",0,0,0,0,0,0,0,,random_no_cue,one
+414,Imagine forgetting how it feels to hold someone. All because of what some devil did to her.,0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,one
+424,"Hello, my sweet.",0,0,0,0,0,0,-1,,random_no_cue,one+two
+428,"Not that I want to get on the wrong side of any devils, but this Karlach is a survivor.",0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,two
+435,"I'm glad to hear it. Whatever's coming, we need to keep our options open.",1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:glad,theme:emotion,one+two
+443,"Still, if you insist on adoring me, then who am I to stop you?",0,0,0,0,0,0,0,,random_no_cue,one
+454,"Hedging your bets with Mystra, I see? I can't say I blame you.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,two
+473,So imagine how stupid I felt when I started to genuinely feel something for you.,0,0,0,0,1,0,1,emotion:weak:I felt,theme:emotion,one+two
+510,He'll never leave me alone. I didn't think he would when I was just one more wretched toy for him to play with.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,one
+520,How dare you - I'm a consummate lover.,2,0,0,0,0,1,2,self_description:strong:I'm a; self_description:weak:I'm,theme:self_description,two
+540,"Fool that I was. But don't worry, I won't be repeating that mistake.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,two
+541,"Oh darling, I'm hurt. I thought we had something special.",1,0,1,0,0,2,2,self_description:weak:I'm; fears_vulnerabilities:weak:hurt,theme:fears_vulnerabilities,one
+545,All denied to us because of what Zariel did to you.,0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,one
+564,A Gur? A monster-hunting vagabond. His people are the reason I'm like this.,1,0,0,2,0,2,3,self_description:weak:I'm; self_explanation:strong:the reason,theme:self_explanation; multi,two
+579,"I was thinking about someone a little more familiar, actually.",0,0,0,0,0,0,0,,random_no_cue,one
+608,That - that was amazing.,0,0,0,0,0,0,0,,random_no_cue,two
+621,"Still, you're not the only person in the world that can read Infernal. I'll do this on my own. As I always do.",0,1,0,2,0,2,3,motivations_values:weak:my own; self_explanation:strong:I always,theme:self_explanation; multi,two
+622,"Actually I'm not really clear on what we have to do, but I assume we're smashing something.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+627,"As much as I wish to sequester you in a deep chamber of my palace and keep you all to myself, there's much to be done.",1,2,0,0,0,2,3,self_description:weak:myself; motivations_values:strong:I wish,theme:motivations_values; multi,two
+628,But I thought you had something... more with Wyll?,0,0,0,0,0,0,0,,random_no_cue,one
+630,I knew it! There's no shame in being curious about power. It is exhilarating.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:shame,theme:fears_vulnerabilities,two
+642,"Because if he doesn't die, then Raphael won't tell me a damn thing about my scars.",0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,two
+657,"And I hate to turn down an invitation. All right, maybe I'll see you there.",0,0,0,0,1,0,1,emotion:weak:I hate,theme:emotion,one
+669,"And of course you know why we're interesting enough that a devil - pardon, a cambion - would proposition us. Because if you don't know that, you may as well sign over your soul now.",0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,two
+672,"It's a shame, but I don't want to risk treating you like you were one of his victims.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:shame,theme:fears_vulnerabilities,one
+690,I'm sure he can. A shame it took a deal with a devil to unravel this.,1,0,1,0,0,2,2,self_description:weak:I'm; fears_vulnerabilities:weak:shame,theme:fears_vulnerabilities,one+two
+698,I want to thank you.,0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,one
+701,At least my lack of tentacles. I'm not sure what's next for you.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+715,"I only need a taste, I swear.",0,0,0,2,0,1,2,self_explanation:strong:I only,theme:self_explanation,one
+727,"I want to be clear - letting Minthara tag along with us was your idea. So if you wake up with a dagger to your throat, that's on you.",0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,two
+738,"I was under no delusions, don't you worry.",0,0,0,0,0,0,0,,random_no_cue,one
+809,I didn't want to say anything because I didn't want to worry you. They're ferocious creatures.,0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,one+two
+825,"You know, I never pictured myself as a hero.",1,0,0,2,0,2,3,self_description:weak:myself; self_explanation:strong:I never,theme:self_explanation; multi,one
+840,Because he was my master or because you thought I couldn't resist finishing the ritual myself?,1,0,1,1,0,3,3,self_description:weak:myself; fears_vulnerabilities:weak:I couldn't; self_explanation:weak:Because,theme:fears_vulnerabilities; theme:self_explanation; multi,two
+861,I'm sorry - I didn't want to hurt you!,1,0,1,0,0,2,2,self_description:weak:I'm; fears_vulnerabilities:weak:hurt,theme:fears_vulnerabilities,one
+882,I'm just too slow right now. Too weak.,2,0,0,0,0,1,2,self_description:strong:I'm just; self_description:weak:I'm,theme:self_description,one+two
+928,"You almost pity Orin, taking Minthara like that. Give her half a chance and she'll gut the shapeshifter like a fish.",0,0,0,0,0,0,0,,random_no_cue,one
+943,Or it's... undersides? Because it's - you know what I mean.,0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,two
+954,Finally. I'm just glad your performance earlier was better than your pillow talk.,2,0,0,0,1,1,3,self_description:strong:I'm just; self_description:weak:I'm; emotion:weak:glad,theme:self_description; theme:emotion,two
+963,This little adventure of ours has taught me that we can't let our lives be ruled by fear. Or else we never really live.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:fear,theme:fears_vulnerabilities,one
+973,"I much prefer it when I'm the one prowling in the shadows, about to strike.",2,0,0,0,0,1,2,self_description:strong:I'm the; self_description:weak:I'm,theme:self_description,one
+1014,"I didn't think twice when the moment came, but now I can't get it off my mind.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+1021,"I wish I could tell you dying isn't so bad, but my experience has been quite... specific. Sorry.",0,2,0,0,0,1,2,motivations_values:strong:I wish,theme:motivations_values,two
+1060,"Ha! No, my love, I'm not jealous of the beating our gith friend will give you.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+1063,I'll never be anything but a spawn now. You've sentenced me to an eternity in darkness.,0,2,0,0,0,1,2,motivations_values:strong:I'll never,theme:motivations_values,one
+1074,"I'm not happy about it either, you know. Especially for one of them to turn up.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+1143,I don't relish the idea of your devil visiting our camp - let alone offering us anything resembling a 'deal'.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,one
+1160,"Ha! No, my love, I'm not jealous of the walking encyclopaedia.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+1176,I suppose it's not exactly common knowledge.,0,0,0,0,0,0,0,,random_no_cue,two
+1177,"If you're looking for another shot, I'm afraid you've missed it.",1,0,2,0,0,2,3,self_description:weak:I'm; fears_vulnerabilities:strong:I'm afraid; fears_vulnerabilities:weak:afraid,theme:fears_vulnerabilities; multi,one
+1188,"When I return to Baldur's Gate, it will be on my terms. And if I can't trust you to help me, then I'll figure it out myself.",1,0,1,0,0,2,2,self_description:weak:myself; fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one+two
+1190,Stop and pull away.,0,0,0,0,0,0,-1,,random_no_cue,one
+1192,"Well, of course I've thought about it. If I completed the ritual instead of Cazador, I'd get all that power. And I could walk in the sun without fear I'd turn into a mind flayer.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:fear,theme:fears_vulnerabilities,two
+1231,I'm not going to submit to this. Don't ask me again.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+1232,"The parasite must be playing with my ears, because I was sure that beardy tramp told Gale to find the Heart of the Absolute and then blow himself up.",0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,one
+1244,"Seven thousand souls have given me the power to carve out my own future, and I want you to be part of it.",0,2,0,0,0,1,2,motivations_values:strong:I want; motivations_values:weak:my own,theme:motivations_values,one+two
+1260,I see. So that's where we stand.,0,0,0,1,0,1,1,self_explanation:weak:So that,theme:self_explanation,one
+1345,That's the spirit! Chin up and all that.,0,0,0,0,0,0,0,,random_no_cue,two
+1358,"I can't forgive you, either.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+1372,I'm afraid that through those runes - somehow - Cazador might still be able to dominate me.,1,0,2,0,0,2,3,self_description:weak:I'm; fears_vulnerabilities:strong:I'm afraid; fears_vulnerabilities:weak:afraid,theme:fears_vulnerabilities,one+two
+1387,Cazador said the scars were his gift. A poem to carry with me.,0,0,0,0,0,0,0,,random_no_cue,two
+1393,"Oh, I don't know, but a little more colour wouldn't hurt. All the black and purple just makes me think of bruises...",0,0,1,0,0,1,1,fears_vulnerabilities:weak:hurt,theme:fears_vulnerabilities,one
+1415,"Not being able to touch you, having to slow down, it's all... I'm just not used to it.",2,0,0,0,0,1,2,self_description:strong:I'm just; self_description:weak:I'm,theme:self_description,two
+1416,"It grants my kind the freedom to walk in the sun, be free of our hunger, and accrue all manner of powers.",2,1,0,0,0,2,3,self_description:strong:my kind; motivations_values:weak:free; motivations_values:weak:freedom,theme:self_description; multi,two
+1417,"You know, I was ready to go this alone, but maybe sticking with the herd isn't such a bad idea.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,one
+1430,"I feed on animals! Boars, deer, kobolds - whatever I can get.",0,0,0,0,0,0,0,,random_no_cue,one
+1446,But it's not enough. Not if I have to fight. I feel so weak.,0,0,0,0,1,0,1,emotion:weak:I feel,theme:emotion,two
+1451,"I mean, of course I'll support you. I'd just rather do it from a distance. Because of the... explosion.",0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,one+two
+1459,I don't know how else to be with someone. No matter how much I'd like to.,0,2,0,0,0,1,2,motivations_values:strong:I'd like,theme:motivations_values,two
+1518,We both know what it is capable of. But I'm not touching it.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+1541,What are you doing?! My head - I can't...,0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+1546,My thoughts exactly. I want to go before the goblins start waking up.,0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,two
+1549,"I'm not here for games, you little - agh!",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+1560,"Now, shall we get on? I want to go before anyone else thanks me for saving their tails.",0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,one
+1580,"Of course if we stumble across their little corpses, you're very welcome to report back to your new friends. But I will not be delivering that news.",0,2,0,0,0,1,2,motivations_values:strong:I will not,theme:motivations_values,one
+1619,"Then again, we're not exactly keeping a low profile out here.",0,0,0,0,0,0,0,,random_no_cue,two
+1625,"...I'm sorry, I - I need to clear my head.",1,2,0,0,0,2,3,self_description:weak:I'm; motivations_values:strong:I need,theme:motivations_values; multi,one
+1630,"I spent two hundred years using my body to lure pretty things back for my Master. What I wanted, how I felt about what I was doing, it never mattered.",0,0,0,0,1,0,1,emotion:weak:I felt,theme:emotion,two
+1661,"You will need to end things with Lae'zel, though. Preferably while I'm not in range of any thrown weapons.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+1692,I'm not going to bite any of them. They don't seem as accommodating as you were.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+1723,"Look, I had a plan. A nice, simple plan - seduce you, sleep with you, manipulate your feelings so you'd never turn on me.",0,0,0,0,0,0,0,,random_no_cue,two
+1762,"My sweet, there is nothing I'd like more.",0,2,0,0,0,1,2,motivations_values:strong:I'd like,theme:motivations_values,one+two
+1782,I never saw myself as a banisher of shadows before.,1,0,0,2,0,2,3,self_description:weak:myself; self_explanation:strong:I never,theme:self_explanation; multi,two
+1795,"So, we're travelling with the famed 'Blade of Frontiers'. I feel safer already.",0,0,0,0,1,0,1,emotion:weak:I feel,theme:emotion,one
+1797,"Please understand, this is important. I need to ask Raphael about some scars Cazador left on my back.",0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,two
+1835,"Ha! No, my love, I'm not jealous of the tiefling.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one+two
+1899,I- I'm not sure if I should.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one+two
+1900,"Well I can't just check in a mirror, can I?",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one+two
+1912,"Just try not to consume anything too expensive or powerful. You may need magic, but I need coin.",0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one
+1940,Perhaps I still am. I was never able to resist their commands.,2,0,0,0,0,1,2,self_description:strong:I was never,theme:self_description,two
+1968,"You know, for all the sense of dread and horror seeping through this place, I really feel quite at home here.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:dread,theme:fears_vulnerabilities,one
+1969,"Promises, promises. But I have other business, I'm afraid.",1,0,2,0,0,2,3,self_description:weak:I'm; fears_vulnerabilities:strong:I'm afraid; fears_vulnerabilities:weak:afraid,theme:fears_vulnerabilities; multi,one
+1979,Of course they did. Why would anything go our way?,0,0,0,0,0,0,0,,random_no_cue,two
+1981,Excuse me? I'm not some bloodhound tracking your scent. I'm of a much higher pedigree.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+2019,I've just remembered I need to be somewhere. But good luck with your hunt.,0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one
+2038,"The parasite must be playing with my ears, because I was sure that beardy tramp told you to find the Heart of the Absolute and then blow yourself up.",0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,one
+2060,"You gave me precious, impossible moments of comfort. I only really wanted a few more.",0,0,0,2,0,1,2,self_explanation:strong:I only,theme:self_explanation,two
+2066,I'm not one to drop my guard and trust the first person who flounces up to me after we crash out of the sky.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+2073,I - I suppose it couldn't hurt.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:hurt,theme:fears_vulnerabilities,one
+2120,You don't have to ask. But I'm glad you did.,1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:glad,theme:emotion,one+two
+2137,I'm not even surprised. You were a mistake from the beginning.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+2151,I'm not about to trade a vampiric master for an infernal one. He's playing with us.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+2152,"Don't worry, there's enough of me to go around. I'm a man of tremendous appetites.",2,0,0,0,0,1,2,self_description:strong:I'm a; self_description:weak:I'm,theme:self_description,one
+2164,So that's why your blood tasted so foul - this magic you're harbouring.,0,0,0,2,0,1,2,self_explanation:strong:that's why; self_explanation:weak:So that,theme:self_explanation,two
+2168,"I won't weep for her, but we could have used her as leverage instead. Sometimes we need to think with our heads before our knives, dear.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,two
+2170,"But fine. If you're determined to ruin your evening, I won't stop you.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,one+two
+2207,"Hello, lover.",0,0,0,0,0,0,-1,,random_no_cue,two
+2235,Because you robbed me of the chance to do it.,0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,one
+2271,"You will need to break up with Karlach, of course. I hope her heart won't literally break. Because it might...",0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,one
+2273,I can't believe Orpheus wants one of us to transform.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+2300,"I don't know what I feel right now. I'm trying to absorb everything and - hells, it's so much...",1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:I feel,theme:emotion,one
+2301,Interesting. I always thought he'd taste a little too sweet.,0,0,0,2,0,1,2,self_explanation:strong:I always,theme:self_explanation,two
+2315,I can't believe Mystra's demanding Gale sacrifice himself to destroy the Absolute.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,two
+2326,"Well that's it, isn't it? I didn't think - because if I had for even half a second I would have realised how stupid this was.",0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,two
+2331,But do be careful. I want you to stay you.,0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,one
+2333,I was just going anyway. I need to clear my head.,0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one
+2343,"We had our fun, but it's far more fun to see Lae'zel trying to romance someone. Who knew githyanki love could be such priceless comedy?",0,0,0,0,0,0,0,,random_no_cue,one
+2356,And I wish I was drinking out of the skulls of everyone who's ever wronged me. Life is tough.,0,2,0,0,0,1,2,motivations_values:strong:I wish,theme:motivations_values,one
+2382,"Of course not, I'm a pussycat really. Just ask anyone who's seen my claws.",2,0,0,0,0,1,2,self_description:strong:I'm a; self_description:weak:I'm,theme:self_description,one
+2386,I used to be agog at everything when I first walked in the sun. Perhaps I'm adjusting to this new life.,2,0,0,0,0,1,2,self_description:strong:I used to be; self_description:weak:I'm,theme:self_description,one
+2398,I - I felt paralysed to do anything about Cazador for so many decades.,0,0,0,0,1,0,1,emotion:weak:I felt,theme:emotion,one+two
+2405,"Honestly, just once could we end up somewhere normal?",0,0,0,0,0,0,0,,random_no_cue,one
+2410,You want to just team up with some blood-stained killer? Because I'm fine with that.,1,0,0,1,0,2,2,self_description:weak:I'm; self_explanation:weak:Because,theme:self_explanation,one
+2415,He had me go out into Baldur's Gate to fetch him the most beautiful souls I could find.,0,0,0,0,0,0,0,,random_no_cue,one
+2433,"No one's going to win, because there won't be a fight.",0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,two
+2447,I hate how right you are.,0,0,0,0,1,0,1,emotion:weak:I hate,theme:emotion,one+two
+2461,"And Wyll? Well, I'm not quite sure. How do you think he'd taste?",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+2473,"And of course you know why we're interesting enough that a devil would come to proposition us. Because if you don't know that, you may as well sign over your soul now.",0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,one+two
+2502,"Although your condition means tasting you could be a risky proposition. You're quite the forbidden fruit, aren't you?",0,0,0,0,0,0,0,,random_no_cue,one
+2532,I'm not an idiot. I saw - argh.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one+two
+2538,Urgh! Gods! Another drop and I would've burnt a hole from lips to navel. I thought we had that fire under control?,0,0,0,0,0,0,0,,random_no_cue,two
+2552,...I don't know what to think. I don't know what I want.,0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,one+two
+2572,Cazador used his tortures to strike terror into me. But I've rarely been more afraid than on the night when I feared Bhaal had claimed you for good.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:afraid,theme:fears_vulnerabilities,one
+2575,"And if I'm the key to this deal of Cazador's, perhaps I can turn this to my advantage...",2,0,0,0,0,1,2,self_description:strong:I'm the; self_description:weak:I'm,theme:self_description,one
+2579,"But if I'm the key to this power he craves, he'll hunt me to the ends of Faerûn.",2,0,0,0,0,1,2,self_description:strong:I'm the; self_description:weak:I'm,theme:self_description,one
+2602,"I'm all too familiar with Gale's blood, unfortunately. I can't recommend it.",1,0,1,0,0,2,2,self_description:weak:I'm; fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+2609,"Tell me I misheard, Gale. Because how would that make sense? How would that even be possible?",0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,two
+2610,I can't even tell if any of you are acting strange because you've been replaced or because this group is full of weirdos.,0,0,1,1,0,2,2,fears_vulnerabilities:weak:I can't; self_explanation:weak:because,theme:fears_vulnerabilities; theme:self_explanation,one
+2618,You -... you're incredible. You deserve something real. I want us to be something real.,0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,one
+2627,And I wish I was drinking out of Cazador's skull. Life is tough.,0,2,0,0,0,1,2,motivations_values:strong:I wish,theme:motivations_values,one+two
+2637,"It's something of a novelty. I'm usually quite busy at night, but now I'm just lying here and thinking.",2,0,0,0,0,1,2,self_description:strong:I'm just; self_description:weak:I'm,theme:self_description,one+two
+2666,"You know, I never dreamed our noble Jaheira would be such a terrible, terrible mother.",0,0,0,2,0,1,2,self_explanation:strong:I never,theme:self_explanation,two
+2687,"I wish it were that simple, but our odds of surviving this are still better together.",0,2,0,0,0,1,2,motivations_values:strong:I wish,theme:motivations_values,one
+2697,"Yes. I suppose there's not much point in me if I won't have sex. My only talent, I'm fully aware.",1,2,0,0,0,2,3,self_description:weak:I'm; motivations_values:strong:I won't,theme:motivations_values; multi,one
+2706,Yes? No? I'm not sure.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one+two
+2708,"If you become as I fear... feral, scrabbling, all but a carrion-creature... I don't think I'll be able to look at you. It will remind me too much of my worst self.",0,0,2,0,0,1,2,fears_vulnerabilities:strong:I fear; fears_vulnerabilities:weak:fear,theme:fears_vulnerabilities,two
+2775,Trust me to do what's best for me - our fates are linked. I need you and you need me. It's that simple.,0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one+two
+2798,Until you.,0,0,0,0,0,0,-1,,random_no_cue,two
+2816,"So, Gale's hedging his bets with Mystra. I can't say I blame him.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one+two
+2825,"Whatever he wrote, he wrote it in Infernal. And if anyone can reveal infernal secrets - Raphael can. That's why we have to do as he asks.",0,0,0,2,0,1,2,self_explanation:strong:That's why,theme:self_explanation,two
+2841,"I'm glad to hear it, although just being careful might not be enough.",1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:glad,theme:emotion,two
+2843,I'm not surprised that the gith's insane device didn't remove our tadpoles. I'm just disappointed.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+2846,Then finding anyone who might know about these worms. I need an expert. Someone who knows how to control these things...,0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one+two
+2848,I won't be caught and dragged back like some animal.,0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,two
+2853,I'm not about to throw my soul away. He's playing with us.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+2855,The Child of Bhaal. I'm glad papa has blessed our dirty little plot.,1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:glad,theme:emotion,one+two
+2858,"No. We defeated Cazador, we can defeat anyone. This world is ours to do with as we please, now. I will not do this.",0,2,0,0,0,1,2,motivations_values:strong:I will not,theme:motivations_values,two
+2869,"So yes, I do worry about facing him. But if we can get his attention, finding the ritual's location will be much easier, and that could give me the edge I need.",0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one
+2886,Obviously I'm glad we didn't level the monastery with that sun cannon. But...,1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:glad,theme:emotion,one
+2892,I just hope she leaves you in one piece. We can't take a tenday for you to recover from whatever her idea of 'fun' is.,0,0,0,0,0,0,0,,random_no_cue,two
+2913,"Well, you know where to find me.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:find me,theme:fears_vulnerabilities,one
+2929,"Why don't we put ourselves out of this misery and just sleep? If I can at least look at you, I won't have wasted my whole evening.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,one
+2941,I wasn't going to bite you. I'm here because I thought we'd have a little fun.,1,0,0,1,0,2,2,self_description:weak:I'm; self_explanation:weak:because,theme:self_explanation,two
+2951,"Oh, I felt wonderful!",0,0,0,0,1,0,0,emotion:weak:I felt,theme:emotion,one+two
+2960,"Now, shall we get on? I want to go before the goblins start waking up.",0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,two
+2977,"Besides, this is... personal. It's better if I handle it alone.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,one
+2988,I'm not an idiot. It has to be those tentacled monsters. Something they did...,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+2995,You don't have to say a thing - I already know how you feel. Because I feel it too.,0,0,0,1,1,1,2,self_explanation:weak:Because; emotion:weak:I feel,theme:self_explanation; theme:emotion,two
+3005,We are sovereigns. My sole endeavour now is to make this world yours and mine alone.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,two
+3074,I'm afraid I'm all out. This party is more humble than I'd like.,1,2,2,0,0,3,5,self_description:weak:I'm; motivations_values:strong:I'd like; fears_vulnerabilities:strong:I'm afraid; fears_vulnerabilities:weak:afraid,theme:motivations_values; theme:fears_vulnerabilities; multi,two
+3089,"But no, I don't think another viewing will serve any purpose. I need someone with a little more expertise.",0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one
+3096,"Alas. It doesn't hurt to ponder the question, though.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:hurt,theme:fears_vulnerabilities,two
+3108,But a friend? I can't think of a single one.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,two
+3124,"You can rest easy, I don't intend a repeat performance. Although I do wonder how the others might taste.",0,0,0,0,0,0,0,,random_no_cue,one+two
+3130,"What? I've obviously thought about it! If I was the one who completed the ritual, I'd have such power. And I could walk in the sun without fear I'd turn into a mind flayer.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:fear,theme:fears_vulnerabilities,two
+3142,"Well, in theory it's simple: destroy Cazador, stop ritual. That's assuming we want to stop the ritual...",0,0,0,0,0,0,0,,random_no_cue,two
+3166,My mind is finally clear. I feel strong. I feel... happy!,0,0,0,0,1,0,1,emotion:weak:I feel,theme:emotion,one
+3176,"Tell him everything - the dream, Cazador's orders - all of it.",0,0,0,0,0,0,0,,random_no_cue,one
+3207,I need to take the fight to him.,0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,one
+3210,"I deserve better than anything that bounty hunter has planned for me, I promise you that.",0,2,0,0,0,1,2,motivations_values:strong:I deserve,theme:motivations_values,two
+3224,"I won't lie, I'm a little impressed.",2,2,0,0,0,2,4,self_description:strong:I'm a; self_description:weak:I'm; motivations_values:strong:I won't,theme:self_description; theme:motivations_values; multi,two
+3227,"And curious you'll remain. The past is dead, I'm not about to exhume it when there's a nice, bright future ahead of me.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+3237,"I - ...I'm sorry, Karlach. It's just, not being able to touch you - having to slow down, it's... I'm just not used to it.",2,0,0,0,0,1,2,self_description:strong:I'm just; self_description:weak:I'm,theme:self_description,two
+3262,"Oh, will you? Because you've got it all figured out, I'm sure.",1,0,0,1,0,2,2,self_description:weak:I'm; self_explanation:weak:Because,theme:self_explanation,one
+3275,I know! Wasn't it impressive?,0,0,0,0,0,0,0,,random_no_cue,two
+3350,"My pretty consort, I don't like to see doubt cast upon your face. Fear not: you are mine.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:Fear,theme:fears_vulnerabilities,two
+3398,What damned language is this?,0,0,0,0,0,0,0,,random_no_cue,one
+3424,"Oh please, you think I'm the only one with secrets? At least you know there's something I'm not telling you.",2,0,0,0,0,1,2,self_description:strong:I'm the; self_description:weak:I'm,theme:self_description,one
+3431,"Of course I did, I know that dance better than anyone. But I always felt nothing.",0,0,0,2,0,1,2,self_explanation:strong:I always,theme:self_explanation,two
+3432,"Well... look, I'm not opposed to revenge, but on my terms. For my reasons - not because of some lost whelps.",2,0,0,1,0,2,3,self_description:strong:I'm not; self_description:weak:I'm; self_explanation:weak:because,theme:self_description; theme:self_explanation; multi,two
+3433,I don't relish the idea of Mizora visiting our camp - let alone offering us anything resembling a 'deal'.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,two
+3469,"Second, they're the reason I'm like this in the first place. It was a group of Gur that attacked me that night in Baldur's Gate.",1,0,0,2,0,2,3,self_description:weak:I'm; self_explanation:strong:the reason,theme:self_explanation; multi,two
+3498,What if there is no other way? What if this is it?,0,0,1,0,0,1,1,fears_vulnerabilities:weak:What if,theme:fears_vulnerabilities,one
+3508,"Of course I will, and you'll drink mine. I can't wait to taste your lips after you've tasted me.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,two
+3512,"Good, I'm getting restless just sitting here. I need to do something.",1,2,0,0,0,2,3,self_description:weak:I'm; motivations_values:strong:I need,theme:motivations_values; multi,two
+3521,Watching you make decisions is rather like watching a tarrasque mating ritual. One simply assumes villages will be destroyed in the process.,0,0,0,0,0,0,0,,random_no_cue,two
+3522,"Please, don't count me out just because of your condition. I'm always up for a challenge.",1,0,0,1,0,2,2,self_description:weak:I'm; self_explanation:weak:because,theme:self_explanation,one+two
+3532,I wonder if she bit the head off her mate after they'd done the deed.,0,0,0,0,0,0,0,,random_no_cue,one+two
+3536,Absolutely. A mere thought experiment.,0,0,0,0,0,0,0,,random_no_cue,one
+3550,"I'm fine with either, naturally. The last thing I want is to ruin these nails digging through rock.",1,2,0,0,0,2,3,self_description:weak:I'm; motivations_values:strong:I want,theme:motivations_values; multi,two
+3570,"So, we've picked up a wizard who managed to get stuck in his own portal? Hardly a promising introduction.",0,0,0,0,0,0,0,,random_no_cue,two
+3574,"I've already tasted you, and that's all the carnal delight I need.",0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,two
+3582,"I had nothing for so long. Nothing. Not even my own body. I will not give it up, now it's mine again.",0,2,0,0,0,1,2,motivations_values:strong:I will not; motivations_values:weak:my own,theme:motivations_values,two
+3591,"But I can't exactly stroll up and ask to look at their backs, can I? They're still under Cazador's clawed thumb.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,two
+3600,"I'll never say you saved me from him, but perhaps you saved me from myself...",1,2,0,0,0,2,3,self_description:weak:myself; motivations_values:strong:I'll never,theme:motivations_values; multi,two
+3602,"Gods, I never though I'd be so relieved to find a light in the darkness.",0,0,0,2,1,1,3,self_explanation:strong:I never; emotion:weak:relieved,theme:self_explanation; theme:emotion,two
+3608,"I won't lie, it's tempting. If I keep the tadpole, I risk transforming into a grotesque monster.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,two
+3623,Turn us into - ha. Hahaha!,0,0,0,0,0,0,0,,random_no_cue,one
+3628,"When Cazador first carved this on me, I didn't fight back. I couldn't. I just knelt there as it happened to me.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I couldn't,theme:fears_vulnerabilities,two
+3643,"Unfortunate, because you're going to hear it.",0,0,0,1,0,1,1,self_explanation:weak:because,theme:self_explanation,one+two
+3647,"I can't remember much, truth be told. Centuries of torment will do that to you.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one+two
+3677,I don't know if I want anyone to.,0,2,0,0,0,1,2,motivations_values:strong:I want,theme:motivations_values,one
+3703,"I'm not afraid. Not of you, not of your darkness, and not of our future.",2,0,1,0,0,2,3,self_description:strong:I'm not; self_description:weak:I'm; fears_vulnerabilities:weak:afraid,theme:self_description; theme:fears_vulnerabilities; multi,one
+3709,"Ugh, yes, you're very impressive. But leave me alone.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,one+two
+3710,"It'd make me think twice, certainly.",0,0,0,0,0,0,0,,random_no_cue,two
+3727,I may be guilty of a bit of embellishment here and there - but I'm no liar. When I vowed we'd save you: we will save you.,2,0,0,0,0,1,2,self_description:strong:I'm no; self_description:weak:I'm,theme:self_description,one
+3728,Because we don't have a choice! Not if we're going to save ourselves from these worms.,0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,two
+3729,"I will, but I won't take it for granted.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,one+two
+3734,"But we should move. We've got a big day ahead of us, and I can't spend it all chatting to you.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+3751,"You made me see I never stopped thinking like I was still his slave, even in freedom.",0,1,0,2,0,2,3,motivations_values:weak:freedom; self_explanation:strong:I never,theme:self_explanation; multi,two
+3761,I'm who I always wanted to be. I have everything I ever wanted.,1,0,0,2,0,2,3,self_description:weak:I'm; self_explanation:strong:I always,theme:self_explanation; multi,one
+3775,"I'm a pawn in some game, but I need to know what we're playing.",2,2,0,0,0,2,4,self_description:strong:I'm a; self_description:weak:I'm; motivations_values:strong:I need,theme:self_description; theme:motivations_values; multi,one
+3787,I'm just looking for a little more excitement. A little more fun.,2,0,0,0,0,1,2,self_description:strong:I'm just; self_description:weak:I'm,theme:self_description,one+two
+3808,But it worked. I feel good. Strong. Happy!,0,0,0,0,1,0,1,emotion:weak:I feel,theme:emotion,one
+3815,"But if you insist on being a hero, I won't get in your way. Just don't expect me to help either.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,two
+3828,"I won't have to worry about the sun, at least.",0,2,0,0,0,1,2,motivations_values:strong:I won't,theme:motivations_values,one
+3831,"So, I couldn't help but overhear that your god's commanded you to - well... explode.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I couldn't,theme:fears_vulnerabilities,two
+3845,Finally. I'm just glad your performance last night was better than your pillow talk.,2,0,0,0,1,1,3,self_description:strong:I'm just; self_description:weak:I'm; emotion:weak:glad,theme:self_description; theme:emotion,two
+3860,Free? I'm not free - I'm trapped!,2,1,0,0,0,2,3,self_description:strong:I'm not; self_description:weak:I'm; motivations_values:weak:Free,theme:self_description; multi,one+two
+3888,I am not interested in being in any love triangle that involves Gale.,2,0,0,0,0,1,2,self_description:strong:I am not; self_description:weak:I am,theme:self_description,one+two
+3899,My chance to know what Cazador did to me? What he has planned for me?,0,0,0,0,0,0,0,,random_no_cue,one
+3941,"Rather thrilling I get to watch the bloodshed first hand. I felt very unfashionable, missing out last time.",0,0,0,0,1,0,1,emotion:weak:I felt,theme:emotion,one
+3942,"You're a sweetheart, but you don't need to worry - I'm just thinking out loud.",2,0,0,0,0,1,2,self_description:strong:I'm just; self_description:weak:I'm,theme:self_description,one+two
+3972,"It hurt, watching you bow to your mistress. I thought you were stronger than that.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:hurt,theme:fears_vulnerabilities,one
+3973,It's not what you think - I'm not some monster!,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one+two
+4007,"Gods. Well, maybe it's for the best. I don't know if killing them feels right, but freeing them? I'm not sure the world is ready to have seven thousand hungry spawn unleashed on it.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one+two
+4010,"And all I had to do was not fall for you... Which is where my nice, simple plan fell apart.",0,0,0,2,0,1,2,self_explanation:strong:I had to,theme:self_explanation,two
+4052,"Listen, we travel together, but we're not friends. I'm not about to share anything with someone I can't trust.",2,0,1,0,0,2,3,self_description:strong:I'm not; self_description:weak:I'm; fears_vulnerabilities:weak:I can't,theme:self_description; theme:fears_vulnerabilities; multi,two
+4077,"Oh, can we? Because you've got it all figured out, I'm sure.",1,0,0,1,0,2,2,self_description:weak:I'm; self_explanation:weak:Because,theme:self_explanation,one
+4091,"I want you by my side as well. Now that you're free, we can craft a new future together.",0,2,0,0,0,1,2,motivations_values:strong:I want; motivations_values:weak:free,theme:motivations_values,two
+4094,"Oh, it's you. Well, I'm glad you like them.",1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:glad,theme:emotion,one
+4100,"Not last night, though. Last night I felt miserable, and it was a revelation.",0,0,0,0,1,0,1,emotion:weak:I felt,theme:emotion,one
+4102,"I admit, I was curious, but it's hardly your concern. I'm happy to do this alone.",1,0,1,0,0,2,2,self_description:weak:I'm; fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,two
+4156,"You... you are full of surprises, aren't you?",0,0,0,0,0,0,0,,random_no_cue,two
+4164,I trust you to make choices that are not going to hurt what we have.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:hurt,theme:fears_vulnerabilities,one
+4171,Can't get enough? I'm not surprised.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+4174,Ugh. I'm not listening to this. You can worship your Father's emissions in your own head.,2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+4198,"Fret not, my soul is quite safe. I am not about to swap one master for another.",2,0,0,0,0,1,2,self_description:strong:I am not; self_description:weak:I am,theme:self_description,one
+4199,You're a warlock. You understand how dangerous the wrong deal can be.,0,0,0,0,0,0,0,,random_no_cue,one+two
+4206,"Now, if you'll excuse me, you're invigorating, but I need something more filling.",0,2,0,0,0,1,2,motivations_values:strong:I need,theme:motivations_values,two
+4212,The norm is to keep dirty thoughts like that to ourselves. But do carry on.,0,0,0,0,0,0,0,,random_no_cue,two
+4216,"Ha! No, my love, I'm not jealous of the drow. You have all the fun you want - if you survive the night.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+4226,Bigoted?! If you'd seen-,0,0,0,0,0,0,-1,,random_no_cue,one
+4247,"I - perhaps I should have, but I'm not used to asking for help and being met with, well... help.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,one
+4249,"I'm not normally impressed by people of your stature, but you're stronger than I gave you credit for.",2,0,0,0,0,1,2,self_description:strong:I'm not; self_description:weak:I'm,theme:self_description,two
+4251,"Well, it certainly sheds some light on the sleepless night you spent tied up, trying to slit my throat. Bloody hells, a Bhaalspawn.",0,0,0,0,0,0,0,,random_no_cue,two
+4257,Huh. We shouldn't be involved with each other any more. I'll sleep alone.,0,0,1,0,0,1,1,fears_vulnerabilities:weak:alone,theme:fears_vulnerabilities,two
+4260,"Oh, what's to tell? I'm a magistrate back in the city - it's all rather tedious.",2,0,0,0,0,1,2,self_description:strong:I'm a; self_description:weak:I'm,theme:self_description,one
+4278,"You are an insolent little pup, aren't you?",0,0,0,0,0,0,0,,random_no_cue,one+two
+4281,Now let's go. We've wasted enough time already.,0,0,0,0,0,0,0,,random_no_cue,one+two
+4289,Why? Because Cazador sent him - why else?,0,0,0,1,0,1,1,self_explanation:weak:Because,theme:self_explanation,one
+4319,"Useful as the hammer would have been, I'm relieved we're not in the devil's debt.",1,0,0,0,1,1,2,self_description:weak:I'm; emotion:weak:relieved,theme:emotion,one
+4381,So why would any vampire give up control over a spawn to create a competitor?,0,0,0,0,0,0,0,,random_no_cue,one
+4396,"It's not a deal, strictly speaking - more of a gentleman's agreement. 'I scratch your back, you read mine.'",0,0,0,0,0,0,0,,random_no_cue,one+two
+4407,"I've been tracing the scars on my back with my fingers, trying to read them by touch, but I can't. They may as well be written in Rashemi.",0,0,1,0,0,1,1,fears_vulnerabilities:weak:I can't,theme:fears_vulnerabilities,one
+4448,I don't know. I never asked for a reading and it's not like I can just peek in a mirror to see.,0,0,0,2,0,1,2,self_explanation:strong:I never,theme:self_explanation,one
+4451,"It's been so long since I've had to make these decisions for myself. I won't lie, it's a daunting prospect.",1,2,0,0,0,2,3,self_description:weak:myself; motivations_values:strong:I won't,theme:motivations_values; multi,two
+4479,"I'm afraid it's warm, but needs must.",1,0,2,0,0,2,3,self_description:weak:I'm; fears_vulnerabilities:strong:I'm afraid; fears_vulnerabilities:weak:afraid,theme:fears_vulnerabilities; multi,two

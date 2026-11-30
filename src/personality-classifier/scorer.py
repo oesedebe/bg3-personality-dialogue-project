@@ -27,6 +27,7 @@ import hashlib
 import re
 import sys
 from pathlib import Path
+import importlib
 
 import numpy as np
 
@@ -34,6 +35,31 @@ TRAITS = ["openness", "conscientiousness", "extraversion", "agreeableness", "neu
 MODEL_KEYS = ["O", "C", "E", "A", "N"]
 MODEL_DIR = Path("vendor/PersonalityTraitsFromText")
 PLACEHOLDER = re.compile(r"\[(?:NAME|LORE)\]")
+ALLOWED_PICKLE_GLOBALS = [
+    "numpy.core.multiarray._reconstruct",
+    "numpy.ndarray",
+    "numpy.dtype",
+    "numpy.dtypes.Float32DType",
+    "numpy.dtypes.Float64DType",
+    "numpy.dtypes.Int64DType",
+]
+
+
+def _load_reviewed(deployment, bundle_path):
+    import torch
+    objs = []
+    for dotted in ALLOWED_PICKLE_GLOBALS:
+        assert dotted.startswith("numpy."), dotted          # only numpy names accepted here
+        module, name = dotted.rsplit(".", 1)
+        objs.append(getattr(importlib.import_module(module), name))
+    last = None
+    for items in (objs, list(zip(objs, ALLOWED_PICKLE_GLOBALS))):   # plain list, then (object, name) pairs
+        try:
+            with torch.serialization.safe_globals(items):
+                return deployment.load_bundle(bundle_path)
+        except Exception as e:
+            last = e
+    raise last
 
 
 def _dummy(texts):
@@ -61,7 +87,7 @@ def _essays_tfidf(clean):
     digest = hashlib.sha256(bundle_path.read_bytes()).hexdigest()
     print(f"loading {bundle_path} (sha256 {digest})")
     try:
-        bundle = deployment.load_bundle(bundle_path)
+        bundle = _load_reviewed(deployment, bundle_path)
     except Exception as e:
         raise SystemExit(
             f"Loading the model bundle failed: {e}\n"
@@ -94,4 +120,10 @@ def get_scorer(name):
         return _essays_tfidf(clean=False)
     if name == "essays_tfidf_clean":
         return _essays_tfidf(clean=True)
+    if name in ("kevsun_softmax", "kevsun_logits"):
+        from .scorer_v2 import load_kevsun
+        return load_kevsun(logits=(name == "kevsun_logits"))
+    if name == "aleph_big5":
+        from .scorer_v3 import load_aleph
+        return load_aleph()
     raise ValueError(f"unknown scorer: {name}")

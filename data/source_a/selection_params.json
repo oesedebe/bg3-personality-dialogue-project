@@ -1,0 +1,133 @@
+{
+  "seed": 0,
+  "per_theme": 60,
+  "emotion_n": 30,
+  "multi_n": 30,
+  "random_no_cue": 50,
+  "overlap_n": 50,
+  "min_candidates": 30,
+  "short_words": 5,
+  "points": {
+    "strong": 2,
+    "weak": 1
+  },
+  "cues": {
+    "self_description": {
+      "strong": [
+        "\\bI(?:'m| am) (?:a|an|the|not|just|only|no)\\b",
+        "\\bI(?:'ve| have) always been\\b",
+        "\\bI was never\\b",
+        "\\bI used to be\\b",
+        "\\b(?:people|someone|men|creatures|those) like me\\b",
+        "\\bmy kind\\b"
+      ],
+      "weak": [
+        "\\bI(?:'m| am)\\b",
+        "\\bmyself\\b"
+      ]
+    },
+    "motivations_values": {
+      "strong": [
+        "\\bI want\\b",
+        "\\bI need\\b",
+        "\\bI wish\\b",
+        "\\bI'd like\\b",
+        "\\bI deserve\\b",
+        "\\bI choose\\b",
+        "\\bI won't\\b",
+        "\\bI will not\\b",
+        "\\bI refuse\\b",
+        "\\bI'll never\\b",
+        "\\bnever again\\b",
+        "\\bI intend\\b",
+        "\\bI mean to\\b"
+      ],
+      "weak": [
+        "\\bmy own\\b",
+        "\\bfree\\b",
+        "\\bfreedom\\b",
+        "\\bworth\\b"
+      ]
+    },
+    "fears_vulnerabilities": {
+      "strong": [
+        "\\bI(?:'m| am) (?:afraid|scared|terrified|frightened|ashamed)\\b",
+        "\\bI (?:fear|dread)\\b"
+      ],
+      "weak": [
+        "\\bafraid\\b",
+        "\\bscared\\b",
+        "\\bterrified\\b",
+        "\\bfear\\b",
+        "\\bfrightened\\b",
+        "\\bdread\\b",
+        "\\bashamed\\b",
+        "\\bshame\\b",
+        "\\bhelpless\\b",
+        "\\bpowerless\\b",
+        "\\balone\\b",
+        "\\bnightmares?\\b",
+        "\\bwhat if\\b",
+        "\\bI can't\\b",
+        "\\bI couldn't\\b",
+        "\\bgo(?:ing)? back\\b",
+        "\\bfind me\\b",
+        "\\bhurt\\b"
+      ]
+    },
+    "self_explanation": {
+      "strong": [
+        "\\bthat's why\\b",
+        "\\bthe reason\\b",
+        "\\bI had to\\b",
+        "\\bI only\\b",
+        "\\bI did (?:it|that|this)\\b",
+        "\\bI always\\b",
+        "\\bI never\\b",
+        "\\bI learned\\b"
+      ],
+      "weak": [
+        "\\bbecause\\b",
+        "\\bso that\\b"
+      ]
+    },
+    "emotion": {
+      "strong": [],
+      "weak": [
+        "\\bI feel\\b",
+        "\\bI felt\\b",
+        "\\bI hate\\b",
+        "\\bI love\\b",
+        "\\bI miss\\b",
+        "\\bglad\\b",
+        "\\brelieved\\b"
+      ]
+    }
+  },
+  "theme_counts": {
+    "self_description": {
+      "any_match": 276,
+      "strong": 65
+    },
+    "motivations_values": {
+      "any_match": 125,
+      "strong": 73
+    },
+    "fears_vulnerabilities": {
+      "any_match": 79,
+      "strong": 6
+    },
+    "self_explanation": {
+      "any_match": 49,
+      "strong": 19
+    },
+    "emotion": {
+      "any_match": 27,
+      "strong": 0
+    }
+  },
+  "n_train_astarion": 2218,
+  "n_selected": 292,
+  "input": "data/final/classifier_meta.csv",
+  "input_sha256": "56216eb248c35c4c6a2ace9414a6da80150575f765048817a80dcd6cc5f02e01"
+}
