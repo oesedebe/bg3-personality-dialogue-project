@@ -1,0 +1,21 @@
+{
+  "run_id": "c-s8_20261202T183430Z",
+  "source": "c-s8",
+  "provider_host": "localhost:11434",
+  "model": "gemma2:9b",
+  "decoding": {
+    "temperature": 0.8,
+    "top_p": 0.95,
+    "top_k": null,
+    "max_tokens": 80,
+    "seed": 0,
+    "samples": 8
+  },
+  "template": "You are writing dialogue for a video game character.\n\nCharacter personality:\n{personality}\n\nScenario:\n{scenario}\n\nThe player says: \"{player_line}\"\n\nWrite the character's reply as a single line of dialogue, in his own voice. Output only the line itself, with no quotation marks, narration, or stage directions.",
+  "personality_file": "/content/source_c.txt",
+  "personality_sha256": "649b4a54cccf6c7ae3424a21fb243c1f5ef3cd78408c6c080a9c8e4df815817c",
+  "scenarios_file": "/content/scenarios.csv",
+  "scenarios_sha256": "9a029845da217dd1269a39979ae935bbcc95715a0dad388d6e3554d09cedf3be",
+  "python": "3.13.16",
+  "openai_sdk": "2.54.0"
+}
