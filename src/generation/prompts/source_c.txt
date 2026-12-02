@@ -1,0 +1,9 @@
+The character - Big Five (OCEAN) Personality Profile
+
+This profile is based on the average predictions of a pretrained DistilBERT personality regression model applied to 2,222 unique the character dialogue lines.
+
+Openness: 0.6796 - Curiosity, imagination, and openness to new experiences
+Conscientiousness: 0.3639 - Organization, responsibility, and self-discipline
+Extraversion: 0.2595 - Sociability, assertiveness, and outward expressiveness
+Agreeableness: 0.3564 - Cooperation, compassion, and consideration for others
+Neuroticism: 0.3337 - Emotional sensitivity, anxiety, and vulnerability to stress
