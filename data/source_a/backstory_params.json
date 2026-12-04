@@ -1,0 +1,25 @@
+{
+  "seed": 0,
+  "per_group": 25,
+  "cues": {
+    "done_to_me": [
+      "\\b(?:did|made|had|forced|left|took|gave|taught|told|kept|put|sent|turned) me\\b",
+      "\\bdid (?:it|that|this|things) to me\\b",
+      "\\bto me\\b.*\\bhe\\b",
+      "\\bhe\\b.*\\bto me\\b"
+    ],
+    "past_plan": [
+      "\\bI had (?:a|my) plan\\b",
+      "\\bmy plan was\\b",
+      "\\bI planned\\b"
+    ],
+    "former_master": [
+      "\\bCazador\\b",
+      "\\bmy master\\b",
+      "\\bmy former master\\b"
+    ]
+  },
+  "n_selected": 41,
+  "input": "data/final/classifier_meta.csv",
+  "input_sha256": "56216eb248c35c4c6a2ace9414a6da80150575f765048817a80dcd6cc5f02e01"
+}

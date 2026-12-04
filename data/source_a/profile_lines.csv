@@ -1,0 +1,178 @@
+theme,id,line,notes,pass
+self_description,3,I would've died had Cazador not appeared and saved me.,,backstory
+self_description,187,"Much as it pains me, you do have a point. Our odds are still better together.",,main
+self_description,305,He captured me a long time ago. Insisted I call him 'master' - I only escaped when the mind flayers snatched me away from him.,,main
+self_description,428,"Not that I want to get on the wrong side of any devils, but this Karlach is a survivor.",,main
+self_description,621,"Still, you're not the only person in the world that can read Infernal. I'll do this on my own. As I always do.",,main
+self_description,1021,"I wish I could tell you dying isn't so bad, but my experience has been quite... specific. Sorry.",,main
+self_description,1231,I'm not going to submit to this. Don't ask me again.,,main
+self_description,1387,Cazador said the scars were his gift. A poem to carry with me.,,main
+self_description,1430,"I feed on animals! Boars, deer, kobolds - whatever I can get.",,main
+self_description,1438,He captured me. Kept me for years as his slave.,,backstory
+self_description,1560,"Now, shall we get on? I want to go before anyone else thanks me for saving their tails.",,main
+self_description,1825,"My old master. Before the mind flayers took me from him. Before this strange, twisted freedom.",,backstory
+self_description,1940,Perhaps I still am. I was never able to resist their commands.,,main
+self_description,1968,"You know, for all the sense of dread and horror seeping through this place, I really feel quite at home here.",,main
+self_description,1981,Excuse me? I'm not some bloodhound tracking your scent. I'm of a much higher pedigree.,,main
+self_description,2043,"Whatever he's left carved in my flesh, it's a mystery to me.",,backstory
+self_description,2066,I'm not one to drop my guard and trust the first person who flounces up to me after we crash out of the sky.,,main
+self_description,2410,You want to just team up with some blood-stained killer? Because I'm fine with that.,,main
+self_description,2591,"It reminds me of my old master Cazador, taunting his slaves with hope when he knew the game was rigged.",,backstory
+self_description,2610,I can't even tell if any of you are acting strange because you've been replaced or because this group is full of weirdos.,,main
+self_description,2843,I'm not surprised that the gith's insane device didn't remove our tadpoles. I'm just disappointed.,,main
+self_description,2995,You don't have to say a thing - I already know how you feel. Because I feel it too.,,main
+self_description,3074,I'm afraid I'm all out. This party is more humble than I'd like.,,main
+self_description,3108,But a friend? I can't think of a single one.,,main
+self_description,3210,"I deserve better than anything that bounty hunter has planned for me, I promise you that.",,main
+self_description,3350,"My pretty consort, I don't like to see doubt cast upon your face. Fear not: you are mine.",,main
+self_description,3424,"Oh please, you think I'm the only one with secrets? At least you know there's something I'm not telling you.",,main
+self_description,3431,"Of course I did, I know that dance better than anyone. But I always felt nothing.",,main
+self_description,3469,"Second, they're the reason I'm like this in the first place. It was a group of Gur that attacked me that night in Baldur's Gate.",,main
+self_description,3512,"Good, I'm getting restless just sitting here. I need to do something.",,main
+self_description,3591,"But I can't exactly stroll up and ask to look at their backs, can I? They're still under Cazador's clawed thumb.",,main
+self_description,3628,"When Cazador first carved this on me, I didn't fight back. I couldn't. I just knelt there as it happened to me.",,main
+self_description,3751,"You made me see I never stopped thinking like I was still his slave, even in freedom.",,main
+self_description,3771,"I've been wearing these scars for so many years, I started to feel around back there. Try to figure out what poem Cazador cut into me.",,backstory
+self_description,3775,"I'm a pawn in some game, but I need to know what we're playing.",,main
+self_description,4052,"Listen, we travel together, but we're not friends. I'm not about to share anything with someone I can't trust.",,main
+self_description,4102,"I admit, I was curious, but it's hardly your concern. I'm happy to do this alone.",,main
+self_description,4254,"It's a poem. A gift from my old master, Cazador. He considered himself quite the artist and used his slaves as a canvas.",,backstory
+self_description,4257,Huh. We shouldn't be involved with each other any more. I'll sleep alone.,,main
+self_description,4260,"Oh, what's to tell? I'm a magistrate back in the city - it's all rather tedious.",,main
+self_description,4268,This rite - it's been Cazador's plan the whole time. He's going to sacrifice me and who knows how many others so he can 'ascend' to all this power.,,backstory
+self_description,4448,I don't know. I never asked for a reading and it's not like I can just peek in a mirror to see.,,main
+motivations_values,13,"I don't think they'd volunteer, of course, but it doesn't make me any less curious.",,main
+motivations_values,42,We delivered the devil. Now I want what I'm owed - we had a deal.,,main
+motivations_values,53,"I thought Cazador's story would end with more of a bang than a whimper, but... well, you did end it. I'm grateful.",,backstory
+motivations_values,143,I did not go to the Hells and back because I like his company - if anyone has to make the sacrifice it should be him.,,main
+motivations_values,179,Perhaps you got the wrong idea. I never slept with you for pleasure alone. Couldn't you tell?,,main
+motivations_values,206,I need to deal with Cazador while I still have any kind of advantage over him.,,main
+motivations_values,280,I'm not sure if I feel worse for them or the creatures of the Underdark. But at least they're free.,,main
+motivations_values,394,"But what could a devil have offered Cazador? He had wealth, power, control - what more could you want?",,backstory
+motivations_values,435,"I'm glad to hear it. Whatever's coming, we need to keep our options open.",,main
+motivations_values,443,"Still, if you insist on adoring me, then who am I to stop you?",,main
+motivations_values,627,"As much as I wish to sequester you in a deep chamber of my palace and keep you all to myself, there's much to be done.",,main
+motivations_values,630,I knew it! There's no shame in being curious about power. It is exhilarating.,,main
+motivations_values,642,"Because if he doesn't die, then Raphael won't tell me a damn thing about my scars.",,main
+motivations_values,669,"And of course you know why we're interesting enough that a devil - pardon, a cambion - would proposition us. Because if you don't know that, you may as well sign over your soul now.",,main
+motivations_values,727,"I want to be clear - letting Minthara tag along with us was your idea. So if you wake up with a dagger to your throat, that's on you.",,main
+motivations_values,759,"Tell her everything - the dream, Cazador's orders - all of it.",,backstory
+motivations_values,1077,Is it time? Can we finally go and end Cazador?,,backstory
+motivations_values,1188,"When I return to Baldur's Gate, it will be on my terms. And if I can't trust you to help me, then I'll figure it out myself.",,main
+motivations_values,1192,"Well, of course I've thought about it. If I completed the ritual instead of Cazador, I'd get all that power. And I could walk in the sun without fear I'd turn into a mind flayer.",,main
+motivations_values,1244,"Seven thousand souls have given me the power to carve out my own future, and I want you to be part of it.",,main
+motivations_values,1416,"It grants my kind the freedom to walk in the sun, be free of our hunger, and accrue all manner of powers.",,main
+motivations_values,1446,But it's not enough. Not if I have to fight. I feel so weak.,,main
+motivations_values,1451,"I mean, of course I'll support you. I'd just rather do it from a distance. Because of the... explosion.",,main
+motivations_values,1661,"You will need to end things with Lae'zel, though. Preferably while I'm not in range of any thrown weapons.",,main
+motivations_values,1723,"Look, I had a plan. A nice, simple plan - seduce you, sleep with you, manipulate your feelings so you'd never turn on me.",,main
+motivations_values,1797,"Please understand, this is important. I need to ask Raphael about some scars Cazador left on my back.",,main
+motivations_values,2060,"You gave me precious, impossible moments of comfort. I only really wanted a few more.",,main
+motivations_values,2120,You don't have to ask. But I'm glad you did.,,main
+motivations_values,2151,I'm not about to trade a vampiric master for an infernal one. He's playing with us.,,main
+motivations_values,2168,"I won't weep for her, but we could have used her as leverage instead. Sometimes we need to think with our heads before our knives, dear.",,main
+motivations_values,2235,Because you robbed me of the chance to do it.,,main
+motivations_values,2386,I used to be agog at everything when I first walked in the sun. Perhaps I'm adjusting to this new life.,,main
+motivations_values,2473,"And of course you know why we're interesting enough that a devil would come to proposition us. Because if you don't know that, you may as well sign over your soul now.",,main
+motivations_values,2575,"And if I'm the key to this deal of Cazador's, perhaps I can turn this to my advantage...",,main
+motivations_values,2618,You -... you're incredible. You deserve something real. I want us to be something real.,,main
+motivations_values,2687,"I wish it were that simple, but our odds of surviving this are still better together.",,main
+motivations_values,2775,Trust me to do what's best for me - our fates are linked. I need you and you need me. It's that simple.,,main
+motivations_values,2825,"Whatever he wrote, he wrote it in Infernal. And if anyone can reveal infernal secrets - Raphael can. That's why we have to do as he asks.",,main
+motivations_values,2846,Then finding anyone who might know about these worms. I need an expert. Someone who knows how to control these things...,,main
+motivations_values,2853,I'm not about to throw my soul away. He's playing with us.,,main
+motivations_values,2886,Obviously I'm glad we didn't level the monastery with that sun cannon. But...,,main
+motivations_values,3005,We are sovereigns. My sole endeavour now is to make this world yours and mine alone.,,main
+motivations_values,3089,"But no, I don't think another viewing will serve any purpose. I need someone with a little more expertise.",,main
+motivations_values,3130,"What? I've obviously thought about it! If I was the one who completed the ritual, I'd have such power. And I could walk in the sun without fear I'd turn into a mind flayer.",,main
+motivations_values,3142,"Well, in theory it's simple: destroy Cazador, stop ritual. That's assuming we want to stop the ritual...",,main
+motivations_values,3176,"Tell him everything - the dream, Cazador's orders - all of it.",,main
+motivations_values,3207,I need to take the fight to him.,,main
+motivations_values,3432,"Well... look, I'm not opposed to revenge, but on my terms. For my reasons - not because of some lost whelps.",,main
+motivations_values,3433,I don't relish the idea of Mizora visiting our camp - let alone offering us anything resembling a 'deal'.,,main
+motivations_values,3574,"I've already tasted you, and that's all the carnal delight I need.",,main
+motivations_values,3582,"I had nothing for so long. Nothing. Not even my own body. I will not give it up, now it's mine again.",,main
+motivations_values,3608,"I won't lie, it's tempting. If I keep the tadpole, I risk transforming into a grotesque monster.",,main
+motivations_values,3728,Because we don't have a choice! Not if we're going to save ourselves from these worms.,,main
+motivations_values,3761,I'm who I always wanted to be. I have everything I ever wanted.,,main
+motivations_values,3815,"But if you insist on being a hero, I won't get in your way. Just don't expect me to help either.",,main
+motivations_values,3972,"It hurt, watching you bow to your mistress. I thought you were stronger than that.",,main
+motivations_values,4007,"Gods. Well, maybe it's for the best. I don't know if killing them feels right, but freeing them? I'm not sure the world is ready to have seven thousand hungry spawn unleashed on it.",,main
+motivations_values,4091,"I want you by my side as well. Now that you're free, we can craft a new future together.",,main
+motivations_values,4164,I trust you to make choices that are not going to hurt what we have.,,main
+motivations_values,4198,"Fret not, my soul is quite safe. I am not about to swap one master for another.",,main
+motivations_values,4381,So why would any vampire give up control over a spawn to create a competitor?,,main
+motivations_values,4396,"It's not a deal, strictly speaking - more of a gentleman's agreement. 'I scratch your back, you read mine.'",,main
+motivations_values,4407,"I've been tracing the scars on my back with my fingers, trying to read them by touch, but I can't. They may as well be written in Rashemi.",,main
+fears_vulnerabilities,17,I don't think I want you to think of me in terms of sex.,,main
+fears_vulnerabilities,68,It's not because... you know... we haven't... in a while?,,main
+fears_vulnerabilities,100,"Swear you'll look after me, and perhaps I won't need to go poking around with my knife.",,main
+fears_vulnerabilities,131,"Even if I wanted to walk away from all of this, I can't. Cazador won't let me.",,main
+fears_vulnerabilities,185,I knew he wouldn't leave me alone even when I was just another wretched toy for him to play with.,,main
+fears_vulnerabilities,382,"If I lose the tadpole, Cazador has control of me, body and soul, and I return to the shadows.",,backstory
+fears_vulnerabilities,414,Imagine forgetting how it feels to hold someone. All because of what some devil did to her.,,main
+fears_vulnerabilities,473,So imagine how stupid I felt when I started to genuinely feel something for you.,,main
+fears_vulnerabilities,510,He'll never leave me alone. I didn't think he would when I was just one more wretched toy for him to play with.,,main
+fears_vulnerabilities,540,"Fool that I was. But don't worry, I won't be repeating that mistake.",,main
+fears_vulnerabilities,672,"It's a shame, but I don't want to risk treating you like you were one of his victims.",,main
+fears_vulnerabilities,809,I didn't want to say anything because I didn't want to worry you. They're ferocious creatures.,,main
+fears_vulnerabilities,840,Because he was my master or because you thought I couldn't resist finishing the ritual myself?,,main
+fears_vulnerabilities,861,I'm sorry - I didn't want to hurt you!,,main
+fears_vulnerabilities,973,"I much prefer it when I'm the one prowling in the shadows, about to strike.",,main
+fears_vulnerabilities,1014,"I didn't think twice when the moment came, but now I can't get it off my mind.",,main
+fears_vulnerabilities,1063,I'll never be anything but a spawn now. You've sentenced me to an eternity in darkness.,,main
+fears_vulnerabilities,1143,I don't relish the idea of your devil visiting our camp - let alone offering us anything resembling a 'deal'.,,main
+fears_vulnerabilities,1224,"No, this hunter is a message. Cazador's letting me know that even out here, he can get to me. He wants me back.",,backstory
+fears_vulnerabilities,1372,I'm afraid that through those runes - somehow - Cazador might still be able to dominate me.,,main
+fears_vulnerabilities,1415,"Not being able to touch you, having to slow down, it's all... I'm just not used to it.",,main
+fears_vulnerabilities,1459,I don't know how else to be with someone. No matter how much I'd like to.,,main
+fears_vulnerabilities,1580,"Of course if we stumble across their little corpses, you're very welcome to report back to your new friends. But I will not be delivering that news.",,main
+fears_vulnerabilities,2137,I'm not even surprised. You were a mistake from the beginning.,,main
+fears_vulnerabilities,2179,"Whatever the bastard wrote, it won't change what he did to me.",,backstory
+fears_vulnerabilities,2326,"Well that's it, isn't it? I didn't think - because if I had for even half a second I would have realised how stupid this was.",,main
+fears_vulnerabilities,2331,But do be careful. I want you to stay you.,,main
+fears_vulnerabilities,2398,I - I felt paralysed to do anything about Cazador for so many decades.,,main
+fears_vulnerabilities,2552,...I don't know what to think. I don't know what I want.,,main
+fears_vulnerabilities,2572,Cazador used his tortures to strike terror into me. But I've rarely been more afraid than on the night when I feared Bhaal had claimed you for good.,,main
+fears_vulnerabilities,2579,"But if I'm the key to this power he craves, he'll hunt me to the ends of Faerûn.",,main
+fears_vulnerabilities,2697,"Yes. I suppose there's not much point in me if I won't have sex. My only talent, I'm fully aware.",,main
+fears_vulnerabilities,2708,"If you become as I fear... feral, scrabbling, all but a carrion-creature... I don't think I'll be able to look at you. It will remind me too much of my worst self.",,main
+fears_vulnerabilities,2848,I won't be caught and dragged back like some animal.,,main
+fears_vulnerabilities,2869,"So yes, I do worry about facing him. But if we can get his attention, finding the ritual's location will be much easier, and that could give me the edge I need.",,main
+fears_vulnerabilities,2977,"Besides, this is... personal. It's better if I handle it alone.",,main
+fears_vulnerabilities,3227,"And curious you'll remain. The past is dead, I'm not about to exhume it when there's a nice, bright future ahead of me.",,main
+fears_vulnerabilities,3237,"I - ...I'm sorry, Karlach. It's just, not being able to touch you - having to slow down, it's... I'm just not used to it.",,main
+fears_vulnerabilities,3498,What if there is no other way? What if this is it?,,main
+fears_vulnerabilities,3647,"I can't remember much, truth be told. Centuries of torment will do that to you.",,main
+fears_vulnerabilities,3703,"I'm not afraid. Not of you, not of your darkness, and not of our future.",,main
+fears_vulnerabilities,3828,"I won't have to worry about the sun, at least.",,main
+fears_vulnerabilities,3860,Free? I'm not free - I'm trapped!,,main
+fears_vulnerabilities,3973,It's not what you think - I'm not some monster!,,main
+fears_vulnerabilities,3984,"It's grim either way, so why not sell what's left of my soul to a devil? Better he has it than Cazador.",,backstory
+fears_vulnerabilities,3992,"If he can find me, anyone can. You've left me exposed.",,backstory
+fears_vulnerabilities,4005,"It doesn't matter anyway. Whatever the bastard wrote, it won't change anything he did to me.",,backstory
+fears_vulnerabilities,4010,"And all I had to do was not fall for you... Which is where my nice, simple plan fell apart.",,main
+fears_vulnerabilities,4319,"Useful as the hammer would have been, I'm relieved we're not in the devil's debt.",,main
+self_explanation,31,He turned me nearly two hundred years ago. I became his spawn and he became my tormentor.,,backstory
+self_explanation,162,"I'm not easily impressed by people, but you're stronger than I gave you credit for.",,main
+self_explanation,564,A Gur? A monster-hunting vagabond. His people are the reason I'm like this.,,main
+self_explanation,825,"You know, I never pictured myself as a hero.",,main
+self_explanation,963,This little adventure of ours has taught me that we can't let our lives be ruled by fear. Or else we never really live.,,main
+self_explanation,1417,"You know, I was ready to go this alone, but maybe sticking with the herd isn't such a bad idea.",,main
+self_explanation,1630,"I spent two hundred years using my body to lure pretty things back for my Master. What I wanted, how I felt about what I was doing, it never mattered.",,main
+self_explanation,2068,"But now that I'm free of him, now that I have a choice, I will do whatever it takes to fight. I'll pay any price to undo what he did to me.",,backstory
+self_explanation,2279,It was a mob of Gur that left me half-dead two hundred years ago. That left me begging Cazador to turn me so I could survive to take revenge.,,backstory
+self_explanation,2300,"I don't know what I feel right now. I'm trying to absorb everything and - hells, it's so much...",,main
+self_explanation,2415,He had me go out into Baldur's Gate to fetch him the most beautiful souls I could find.,,main
+self_explanation,2637,"It's something of a novelty. I'm usually quite busy at night, but now I'm just lying here and thinking.",,main
+self_explanation,2858,"No. We defeated Cazador, we can defeat anyone. This world is ours to do with as we please, now. I will not do this.",,main
+self_explanation,2962,"I - yes. Yes, I ate whatever disgusting vermin my master picked. So you can see why I'm slow to trust you.",,backstory
+self_explanation,3600,"I'll never say you saved me from him, but perhaps you saved me from myself...",,main
+self_explanation,3727,I may be guilty of a bit of embellishment here and there - but I'm no liar. When I vowed we'd save you: we will save you.,,main
+self_explanation,3899,My chance to know what Cazador did to me? What he has planned for me?,,main
+self_explanation,4100,"Not last night, though. Last night I felt miserable, and it was a revelation.",,main
+self_explanation,4180,"Spite made me who I am. Now let sleeping dogs lie, lest you get bitten.",,backstory
+self_explanation,4247,"I - perhaps I should have, but I'm not used to asking for help and being met with, well... help.",,main
+self_explanation,4249,"I'm not normally impressed by people of your stature, but you're stronger than I gave you credit for.",,main
+self_explanation,4253,Cazador liked to toy with people too. Let them think there was hope right until the end. Until he snatched it all away.,,backstory
+self_explanation,4451,"It's been so long since I've had to make these decisions for myself. I won't lie, it's a daunting prospect.",,main

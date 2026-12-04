@@ -1,0 +1,42 @@
+id,line_clean,cues,picked_for
+3,I would've died had Cazador not appeared and saved me.,former_master:cazador,former_master
+31,He turned me nearly two hundred years ago. I became his spawn and he became my tormentor.,done_to_me:turned me,done_to_me
+53,"I thought Cazador's story would end with more of a bang than a whimper, but... well, you did end it. I'm grateful.",former_master:cazador,former_master
+382,"If I lose the tadpole, Cazador has control of me, body and soul, and I return to the shadows.",former_master:cazador,former_master
+394,"But what could a devil have offered Cazador? He had wealth, power, control - what more could you want?",former_master:cazador,former_master
+634,"They may have no idea who they're working for. Cazador likely paid someone to pay someone to call in a favour, and here we are.",former_master:cazador,former_master
+759,"Tell her everything - the dream, Cazador's orders - all of it.",former_master:cazador,former_master
+864,Cazador Szarr is a vampire lord in Baldur's Gate. The patriarch of his coven and a monster obsessed with power.,former_master:cazador,former_master
+877,What did he do to me?,done_to_me:he do to me,done_to_me
+1077,Is it time? Can we finally go and end Cazador?,former_master:cazador,former_master
+1163,Cazador was only figuratively hellish - there were never any devils hanging about the crypt.,former_master:cazador,former_master
+1181,It seems Cazador wants me back.,former_master:cazador,former_master
+1193,"It is full of terrible secrets, including Cazador's bloody 'Rite of Profane Ascension', but it told me nothing new.",done_to_me:told me; former_master:cazador,done_to_me; former_master
+1224,"No, this hunter is a message. Cazador's letting me know that even out here, he can get to me. He wants me back.",done_to_me:to me. he; done_to_me:he can get to me; former_master:cazador,done_to_me; former_master
+1279,Then let me make it up to you. You gave me a wonderful gift - it's only fair I return the favour.,done_to_me:gave me,done_to_me
+1438,He captured me. Kept me for years as his slave.,done_to_me:kept me,done_to_me
+1552,"Now that you know what I am, I should tell you that Cazador was more than just a slaver.",former_master:cazador,former_master
+1825,"My old master. Before the mind flayers took me from him. Before this strange, twisted freedom.",done_to_me:took me,done_to_me
+1922,The point is I have history with these barbarians. Cazador's sending a message.,former_master:cazador,former_master
+2009,"A gift from Cazador, written in flesh. I think it says 'mind your own damn business'.",former_master:cazador,former_master
+2043,"Whatever he's left carved in my flesh, it's a mystery to me.","done_to_me:he's left carved in my flesh, it's a mystery to me",done_to_me
+2068,"But now that I'm free of him, now that I have a choice, I will do whatever it takes to fight. I'll pay any price to undo what he did to me.",done_to_me:he did to me,done_to_me
+2179,"Whatever the bastard wrote, it won't change what he did to me.",done_to_me:he did to me,done_to_me
+2279,It was a mob of Gur that left me half-dead two hundred years ago. That left me begging Cazador to turn me so I could survive to take revenge.,done_to_me:left me; former_master:cazador,done_to_me
+2291,"The very same. It obviously put me off your neck, but now I can't help but wonder how the others taste.",done_to_me:put me,done_to_me
+2591,"It reminds me of my old master Cazador, taunting his slaves with hope when he knew the game was rigged.",former_master:cazador,former_master
+2849,"Whatever Cazador did to me, it was more than his usual sadism: it had purpose.",former_master:cazador,former_master
+2962,"I - yes. Yes, I ate whatever disgusting vermin my master picked. So you can see why I'm slow to trust you.",former_master:my master,former_master
+3186,You deserve a reward. I am so very pleased with what you gave me.,done_to_me:gave me,done_to_me
+3192,Back to Cazador. There's no other reason he'd want me alive.,former_master:cazador,former_master
+3607,"It gave me another gift, too. Just like it did the first time it appeared. Rather generous, if you ask me.",done_to_me:gave me,done_to_me
+3771,"I've been wearing these scars for so many years, I started to feel around back there. Try to figure out what poem Cazador cut into me.",former_master:cazador,former_master
+3851,I've been thinking about the runes Cazador carved into my back.,former_master:cazador,former_master
+3853,"You're not one of them. They took you, same as they took me.",done_to_me:took me,done_to_me
+3984,"It's grim either way, so why not sell what's left of my soul to a devil? Better he has it than Cazador.",former_master:cazador,former_master
+3992,"If he can find me, anyone can. You've left me exposed.",done_to_me:left me,done_to_me
+4005,"It doesn't matter anyway. Whatever the bastard wrote, it won't change anything he did to me.",done_to_me:he did to me,done_to_me
+4180,"Spite made me who I am. Now let sleeping dogs lie, lest you get bitten.",done_to_me:made me,done_to_me
+4253,Cazador liked to toy with people too. Let them think there was hope right until the end. Until he snatched it all away.,former_master:cazador,former_master
+4254,"It's a poem. A gift from my old master, Cazador. He considered himself quite the artist and used his slaves as a canvas.",former_master:cazador,former_master
+4268,This rite - it's been Cazador's plan the whole time. He's going to sacrifice me and who knows how many others so he can 'ascend' to all this power.,former_master:cazador,former_master
