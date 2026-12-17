@@ -1,0 +1,509 @@
+{
+  "mode": "perline",
+  "n_boot": 5000,
+  "seed": 0,
+  "n_scenarios": 12,
+  "scorer": "aleph_big5",
+  "calibration": "results/personality_k96_dev/calibration_dev_aleph_big5.json",
+  "baseline": "control",
+  "runs": {
+    "control": "results/generations/control-s8_20261122T194721Z.jsonl",
+    "b": "results/generations/b-s8_20261122T194049Z.jsonl",
+    "a": "results/generations/a-s8_20261204T201212Z.jsonl",
+    "c": "results/generations/c-s8_20261202T183430Z.jsonl"
+  },
+  "conditions": [
+    {
+      "condition": "control",
+      "trait": "openness",
+      "diagnostic": true,
+      "score": 0.9175952935280899,
+      "lo": 0.8350999785315556,
+      "hi": 0.9983807231066749
+    },
+    {
+      "condition": "control",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "score": 0.3390650108922273,
+      "lo": 0.22209709714782852,
+      "hi": 0.44634016845448055
+    },
+    {
+      "condition": "control",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "score": 0.6567569854669273,
+      "lo": 0.5778043110854924,
+      "hi": 0.7368802962242625
+    },
+    {
+      "condition": "control",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "score": 0.7045327342348173,
+      "lo": 0.6042355515509068,
+      "hi": 0.8065783025240914
+    },
+    {
+      "condition": "control",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "score": 0.3804142837094939,
+      "lo": 0.2301972675339736,
+      "hi": 0.5605236114218919
+    },
+    {
+      "condition": "b",
+      "trait": "openness",
+      "diagnostic": true,
+      "score": 0.9041510828149816,
+      "lo": 0.8145024086814374,
+      "hi": 0.9797098640274877
+    },
+    {
+      "condition": "b",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "score": 0.3854600916711206,
+      "lo": 0.27118890983247185,
+      "hi": 0.4784249066724137
+    },
+    {
+      "condition": "b",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "score": 0.6255704006568218,
+      "lo": 0.5145162893003241,
+      "hi": 0.7467862999959227
+    },
+    {
+      "condition": "b",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "score": 0.6041024840281656,
+      "lo": 0.5040625852435672,
+      "hi": 0.7037009713278773
+    },
+    {
+      "condition": "b",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "score": 0.3730613924362842,
+      "lo": 0.2802098221455253,
+      "hi": 0.4786587943562911
+    },
+    {
+      "condition": "a",
+      "trait": "openness",
+      "diagnostic": true,
+      "score": 0.9704862606401244,
+      "lo": 0.8884713871404528,
+      "hi": 1.0608693684839332
+    },
+    {
+      "condition": "a",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "score": 0.35395435404886183,
+      "lo": 0.2161231905357757,
+      "hi": 0.4675750595357385
+    },
+    {
+      "condition": "a",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "score": 0.6722956672310829,
+      "lo": 0.6008042325614952,
+      "hi": 0.7524555206531659
+    },
+    {
+      "condition": "a",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "score": 0.6208547063482305,
+      "lo": 0.538478760200087,
+      "hi": 0.701907948392909
+    },
+    {
+      "condition": "a",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "score": 0.3841609644829684,
+      "lo": 0.30825224508747245,
+      "hi": 0.46496901189057094
+    },
+    {
+      "condition": "c",
+      "trait": "openness",
+      "diagnostic": true,
+      "score": 0.9356702654622495,
+      "lo": 0.827125392225571,
+      "hi": 1.0559198673077237
+    },
+    {
+      "condition": "c",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "score": 0.24273792704722533,
+      "lo": 0.13671515616006216,
+      "hi": 0.3319605883662007
+    },
+    {
+      "condition": "c",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "score": 0.6149116364734558,
+      "lo": 0.5376713922358856,
+      "hi": 0.6813811542155841
+    },
+    {
+      "condition": "c",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "score": 0.8533010547592615,
+      "lo": 0.750294954602335,
+      "hi": 0.9594235395779833
+    },
+    {
+      "condition": "c",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "score": 0.31133114523739397,
+      "lo": 0.18704151177662426,
+      "hi": 0.4651570482596677
+    }
+  ],
+  "comparisons": [
+    {
+      "comparison": "b - control",
+      "trait": "openness",
+      "diagnostic": true,
+      "diff": -0.013444210713108307,
+      "lo": -0.10696614279101281,
+      "hi": 0.07050852822915955,
+      "excludes_0": false,
+      "share_diff_above_0": 0.3958,
+      "fraction_of_real_gap": 0.9734554698495991
+    },
+    {
+      "comparison": "b - control",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "diff": 0.046395080778893316,
+      "lo": -0.019115874810965258,
+      "hi": 0.10834703107954433,
+      "excludes_0": false,
+      "share_diff_above_0": 0.9162,
+      "fraction_of_real_gap": -1.0219546085279618
+    },
+    {
+      "comparison": "b - control",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "diff": -0.0311865848101055,
+      "lo": -0.11386535298273281,
+      "hi": 0.06723533294377067,
+      "excludes_0": false,
+      "share_diff_above_0": 0.2426,
+      "fraction_of_real_gap": 1.5037989069059194
+    },
+    {
+      "comparison": "b - control",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "diff": -0.10043025020665175,
+      "lo": -0.18016242833982687,
+      "hi": -0.023859360063215772,
+      "excludes_0": true,
+      "share_diff_above_0": 0.0064,
+      "fraction_of_real_gap": 21.95733193997324
+    },
+    {
+      "comparison": "b - control",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "diff": -0.00735289127320965,
+      "lo": -0.12747315270385115,
+      "hi": 0.09805746288304035,
+      "excludes_0": false,
+      "share_diff_above_0": 0.4624,
+      "fraction_of_real_gap": -0.07674027534822825
+    },
+    {
+      "comparison": "a - control",
+      "trait": "openness",
+      "diagnostic": true,
+      "diff": 0.05289096711203456,
+      "lo": -0.03319549117392549,
+      "hi": 0.12886014177929606,
+      "excludes_0": false,
+      "share_diff_above_0": 0.889,
+      "fraction_of_real_gap": -3.829678241404287
+    },
+    {
+      "comparison": "a - control",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "diff": 0.014889343156634538,
+      "lo": -0.05619813577650348,
+      "hi": 0.07728301165795216,
+      "excludes_0": false,
+      "share_diff_above_0": 0.6694,
+      "fraction_of_real_gap": -0.32797082366110053
+    },
+    {
+      "comparison": "a - control",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "diff": 0.015538681764155626,
+      "lo": -0.0630980033000621,
+      "hi": 0.08946856100034584,
+      "excludes_0": false,
+      "share_diff_above_0": 0.6638,
+      "fraction_of_real_gap": -0.7492661602409401
+    },
+    {
+      "comparison": "a - control",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "diff": -0.08367802788658685,
+      "lo": -0.1399299001282391,
+      "hi": -0.023857717044302323,
+      "excludes_0": true,
+      "share_diff_above_0": 0.003,
+      "fraction_of_real_gap": 18.294749147866135
+    },
+    {
+      "comparison": "a - control",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "diff": 0.003746680773474509,
+      "lo": -0.16238279522255347,
+      "hi": 0.15363488000390726,
+      "excludes_0": false,
+      "share_diff_above_0": 0.5304,
+      "fraction_of_real_gap": 0.03910316411802988
+    },
+    {
+      "comparison": "c - control",
+      "trait": "openness",
+      "diagnostic": true,
+      "diff": 0.018074971934159634,
+      "lo": -0.0659495618233146,
+      "hi": 0.10578160954173661,
+      "excludes_0": false,
+      "share_diff_above_0": 0.6528,
+      "fraction_of_real_gap": -1.308755171438225
+    },
+    {
+      "comparison": "c - control",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "diff": -0.09632708384500197,
+      "lo": -0.16440182805211712,
+      "hi": -0.030214867408600875,
+      "excludes_0": true,
+      "share_diff_above_0": 0.0016,
+      "fraction_of_real_gap": 2.1218177791435955
+    },
+    {
+      "comparison": "c - control",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "diff": -0.041845348993471476,
+      "lo": -0.11579055797677332,
+      "hi": 0.028790249559096953,
+      "excludes_0": false,
+      "share_diff_above_0": 0.1296,
+      "fraction_of_real_gap": 2.0177582912217007
+    },
+    {
+      "comparison": "c - control",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "diff": 0.14876832052444422,
+      "lo": 0.07354402368364397,
+      "hi": 0.22690944172112118,
+      "excludes_0": true,
+      "share_diff_above_0": 1.0,
+      "fraction_of_real_gap": -32.52561244431912
+    },
+    {
+      "comparison": "c - control",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "diff": -0.0690831384720999,
+      "lo": -0.1700855284932004,
+      "hi": 0.01930410700645848,
+      "excludes_0": false,
+      "share_diff_above_0": 0.0752,
+      "fraction_of_real_gap": -0.7210033266212788
+    },
+    {
+      "comparison": "b - a",
+      "trait": "openness",
+      "diagnostic": true,
+      "diff": -0.06633517782514287,
+      "lo": -0.14755942714400588,
+      "hi": -0.000284748881434424,
+      "excludes_0": true,
+      "share_diff_above_0": 0.0246,
+      "fraction_of_real_gap": 4.803133711253886
+    },
+    {
+      "comparison": "b - a",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "diff": 0.03150573762225878,
+      "lo": -0.03701512720987616,
+      "hi": 0.09484439811658377,
+      "excludes_0": false,
+      "share_diff_above_0": 0.8222,
+      "fraction_of_real_gap": -0.6939837848668612
+    },
+    {
+      "comparison": "b - a",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "diff": -0.046725266574261126,
+      "lo": -0.1225929649614651,
+      "hi": 0.037534295409568416,
+      "excludes_0": false,
+      "share_diff_above_0": 0.1306,
+      "fraction_of_real_gap": 2.2530650671468595
+    },
+    {
+      "comparison": "b - a",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "diff": -0.016752222320064902,
+      "lo": -0.08257737956785914,
+      "hi": 0.042136964295059406,
+      "excludes_0": false,
+      "share_diff_above_0": 0.3026,
+      "fraction_of_real_gap": 3.662582792107105
+    },
+    {
+      "comparison": "b - a",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "diff": -0.011099572046684159,
+      "lo": -0.08276403411679595,
+      "hi": 0.0568725965926811,
+      "excludes_0": false,
+      "share_diff_above_0": 0.3892,
+      "fraction_of_real_gap": -0.11584343946625814
+    },
+    {
+      "comparison": "b - c",
+      "trait": "openness",
+      "diagnostic": true,
+      "diff": -0.03151918264726794,
+      "lo": -0.16170974835598223,
+      "hi": 0.09178875562502066,
+      "excludes_0": false,
+      "share_diff_above_0": 0.3166,
+      "fraction_of_real_gap": 2.2822106412878242
+    },
+    {
+      "comparison": "b - c",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "diff": 0.14272216462389528,
+      "lo": 0.05683236404508233,
+      "hi": 0.21271972034646747,
+      "excludes_0": true,
+      "share_diff_above_0": 0.9996,
+      "fraction_of_real_gap": -3.1437723876715573
+    },
+    {
+      "comparison": "b - c",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "diff": 0.010658764183365976,
+      "lo": -0.0605575748185704,
+      "hi": 0.08673294939799225,
+      "excludes_0": false,
+      "share_diff_above_0": 0.6022,
+      "fraction_of_real_gap": -0.5139593843157813
+    },
+    {
+      "comparison": "b - c",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "diff": -0.24919857073109597,
+      "lo": -0.371009419640177,
+      "hi": -0.135509892285336,
+      "excludes_0": true,
+      "share_diff_above_0": 0.0,
+      "fraction_of_real_gap": 54.48294438429237
+    },
+    {
+      "comparison": "b - c",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "diff": 0.06173024719889025,
+      "lo": -0.03578574946670113,
+      "hi": 0.1550175067298217,
+      "excludes_0": false,
+      "share_diff_above_0": 0.8902,
+      "fraction_of_real_gap": 0.6442630512730505
+    },
+    {
+      "comparison": "a - c",
+      "trait": "openness",
+      "diagnostic": true,
+      "diff": 0.034815995177874925,
+      "lo": -0.10834988308294355,
+      "hi": 0.15889299099023144,
+      "excludes_0": false,
+      "share_diff_above_0": 0.7112,
+      "fraction_of_real_gap": -2.520923069966062
+    },
+    {
+      "comparison": "a - c",
+      "trait": "conscientiousness",
+      "diagnostic": true,
+      "diff": 0.1112164270016365,
+      "lo": 0.026129061752969054,
+      "hi": 0.194756624593962,
+      "excludes_0": true,
+      "share_diff_above_0": 0.9952,
+      "fraction_of_real_gap": -2.4497886028046962
+    },
+    {
+      "comparison": "a - c",
+      "trait": "extraversion",
+      "diagnostic": true,
+      "diff": 0.0573840307576271,
+      "lo": -0.014711296787330188,
+      "hi": 0.1344333374373187,
+      "excludes_0": false,
+      "share_diff_above_0": 0.9378,
+      "fraction_of_real_gap": -2.7670244514626408
+    },
+    {
+      "comparison": "a - c",
+      "trait": "agreeableness",
+      "diagnostic": false,
+      "diff": -0.23244634841103107,
+      "lo": -0.3066477597031432,
+      "hi": -0.1608663278680373,
+      "excludes_0": true,
+      "share_diff_above_0": 0.0,
+      "fraction_of_real_gap": 50.820361592185264
+    },
+    {
+      "comparison": "a - c",
+      "trait": "neuroticism",
+      "diagnostic": true,
+      "diff": 0.07282981924557441,
+      "lo": -0.0560353377667828,
+      "hi": 0.17612006530168098,
+      "excludes_0": false,
+      "share_diff_above_0": 0.8808,
+      "fraction_of_real_gap": 0.7601064907393086
+    }
+  ]
+}

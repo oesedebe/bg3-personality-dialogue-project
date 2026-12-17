@@ -1,9 +1,9 @@
 """
 Shared text preprocessing for the BG3 character and personality classifiers.
 
-Use this module for BOTH the training data and any generated line scored at
-evaluation time, so the classifier never sees text that was cleaned or masked
-differently from what it trained on.
+this script should and was used for both the training data and any generated line scored at
+evaluation time, so the evaluators never see text that was cleaned or masked
+differently from what they trained on.
 
     from src.preprocess import preprocess
     text = preprocess(raw_or_already_cleaned_line)
@@ -13,16 +13,16 @@ the already-cleaned `line_clean` column.
 
 Masking rule: PEOPLE become [NAME], LORE becomes [LORE]. Entries that are
 capitalized match case-sensitively (so ordinary words like "weave" are left
-alone); entries written all-lowercase match in any case.
+alone, as opposed to "the Weave"); entries written all-lowercase match in any case.
 
-These lists were built from train-split top terms only, so dev and test never
-influenced them. Update DECISIONS.md if you need to update the lists
+These lists were built from train-split top terms only, so dev and test never influenced them
 """
 import re
 import unicodedata
 
 # Unfilled engine placeholders for the player's name, e.g.
 # [GEN_PlayerName2_85df4a15-4d9b-4f68-0512-d104305d8dac]
+# this is separate from the PEOPLE and LORE masking but still good to have for cleanliness
 PLACEHOLDER = re.compile(
     r"\[[A-Za-z0-9_]+_[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-"
     r"[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\]"
@@ -45,8 +45,6 @@ LORE = [
 
 
 def _compile(words):
-    """Capitalized entries match case-sensitively; all-lowercase entries match any case.
-    Longest entries first, so multi-word names win over their parts."""
     groups = (
         ([w for w in words if w != w.lower()], 0),
         ([w for w in words if w == w.lower()], re.IGNORECASE),
@@ -75,7 +73,7 @@ def clean_line(s: str) -> str:
 
 
 def mask(s: str) -> str:
-    """Replace character names with [NAME] and BG3-specific lore terms with [LORE]."""
+    """Replace character names with [NAME] and BG3 specific lore terms with [LORE]."""
     for rx in _PEOPLE_RX:
         s = rx.sub("[NAME]", s)
     for rx in _LORE_RX:
@@ -88,6 +86,7 @@ def preprocess(s: str) -> str:
 
 
 if __name__ == "__main__":
+    # a few chosen tricky tests to make sure preprocessing works as expected
     cases = {
         "Gale's plan, said Astarion.": "[NAME]'s plan, said [NAME].",
         "Hello<br>there": "Hello there",
@@ -101,5 +100,5 @@ if __name__ == "__main__":
     for given, expected in cases.items():
         got = preprocess(given)
         assert got == expected, f"{given!r}\n  got      {got!r}\n  expected {expected!r}"
-        assert preprocess(got) == got, f"not idempotent on {given!r}"
+        assert preprocess(got) == got, f"not repeatable on {given!r}"
     print("preprocess self-tests passed")

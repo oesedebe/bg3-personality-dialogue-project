@@ -1,9 +1,9 @@
 """
 scorer.py for Ritsuk0/aleph-big5-fullp (ModernBERT-large, five-output Big Five regression head).
 
-What the model card says, and what this adapter does about it:
+notes about the model card
   * Outputs are five scores between 0 and 1, in the order openness, conscientiousness,
-    extraversion, agreeableness, neuroticism. That is the same order as TRAITS, so no reordering.
+    extraversion, agreeableness, neuroticism. same order as TRAITS, so we don't reorder.
     The raw outputs are used as they come (no softmax, no clipping).
   * The model takes up to 4096 tokens. A 12-line window is a few hundred tokens, so it goes in whole.
     Anything longer is split into word-boundary chunks and the chunk scores are averaged.
@@ -11,11 +11,11 @@ What the model card says, and what this adapter does about it:
     from the checkpoint (the problem that stopped the Personality_LM attempt).
   * [NAME] and [LORE] placeholders are removed before scoring, as in the other scorers.
 
-Notes:
+a few difficulties:
   * The card reports weak validation (mean Pearson r about 0.14 on a Reddit test set and 0.40 on PAN 2015),
-    lists Essays among its training sources (as Source C's model does), and shows no license.
+    and does list Essays among its training sources (as Source C's model does). but it's not the only training source
   * It is ModernBERT-large (about 0.4B parameters), so scoring is slower than the earlier models.
-    It runs on CPU by default. Set PERSONALITY_DEVICE=mps to try the Apple GPU.
+    It runs on CPU by default
 
 """
 import os
@@ -28,13 +28,14 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 from .scorer import TRAITS
 
 MODEL_ID = "Ritsuk0/aleph-big5-fullp"
-REVISION = None          # TODO: set to the commit hash from the model page
+REVISION = None         
 MAX_LEN = 4096
 BATCH = 8
 DEVICE = os.environ.get("PERSONALITY_DEVICE", "cpu")
 CARD_ORDER = ["openness", "conscientiousness", "extraversion", "agreeableness", "neuroticism"]
 PLACEHOLDER = re.compile(r"\[(?:NAME|LORE)\]")
 
+# quick check to make sure reordering isnt necessary
 assert CARD_ORDER == TRAITS, "the model card's trait order no longer matches TRAITS; add a reordering step"
 
 
@@ -64,7 +65,7 @@ def load_aleph():
         if len(ids) <= MAX_LEN:
             return [ids]
         words = text.split()
-        n = -(-len(ids) // (MAX_LEN - 64))        # leave headroom for special tokens
+        n = -(-len(ids) // (MAX_LEN - 64))       
         size = -(-len(words) // n)
         return [tok(" ".join(words[i:i + size]), truncation=True, max_length=MAX_LEN)["input_ids"]
                 for i in range(0, len(words), size)]

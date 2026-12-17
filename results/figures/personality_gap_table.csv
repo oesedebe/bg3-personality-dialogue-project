@@ -1,0 +1,6 @@
+trait,mean_other,mean_astarion,gap,window_auc,separation,direction,usable
+openness,0.733,0.719,-0.014,0.356,0.644,Astarion lower,no
+conscientiousness,0.513,0.467,-0.045,0.08,0.92,Astarion lower,yes
+extraversion,0.473,0.452,-0.021,0.286,0.714,Astarion lower,no
+agreeableness,0.466,0.462,-0.005,0.47,0.53,Astarion lower,no
+neuroticism,0.42,0.516,0.096,0.974,0.974,Astarion higher,yes

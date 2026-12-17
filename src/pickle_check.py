@@ -1,3 +1,4 @@
+# i mentioned this in scorer.py, but we ran this to see what other objects we needed to include in the ALLOWED_PICKLE_GLOBALS
 import pickletools, zipfile
 
 path = "../vendor/PersonalityTraitsFromText/pytorch_model.bin"

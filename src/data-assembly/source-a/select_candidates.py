@@ -1,5 +1,6 @@
 """
-Script for picking the lines for source A to rate by hand.
+this is the script that automatically picks the lines for source A off of the themes and cue lists. 
+then we rate by hand.
 
 Run once from the repo root:
 
@@ -11,7 +12,7 @@ Writes  data/source_a/
             selection_key.csv                       why each line was picked; don't open before rating
             selection_params.json                   cue lists, parameters, input hash (for DECISIONS.md)
 
-selection process in order:
+this is the selection process:
   1. Score every train-split Astarion line against the cue lists below (strong cue = 2, weak = 1,
      once per theme, highest tier wins) and print how many lines match each theme.
   2. Flag any theme with fewer than MIN_CANDIDATES matches. then have to decide whether to merge or drop it
@@ -19,10 +20,10 @@ selection process in order:
      several themes, so the sample is not dominated by self-description.
   4. Add RANDOM_NO_CUE lines that match no cue at all, to estimate what the cues miss.
   5. Split the lines between the two raters, with OVERLAP_N lines rated by both.
-  The rating sheets are shuffled and show no scores or themes, so raters are not anchored by the ranking.
 
-The script refuses to overwrite earlier output unless you pass --force (re-running after ratings
-exist would silently change which lines you rated).
+  The rating sheets are shuffled and show no scores or themes . so once we hand-rate, our rating will likely take precedence over the automatic ratings
+
+The script refuses to overwrite earlier output unless you pass --force 
 """
 import hashlib
 import json
@@ -33,7 +34,6 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-# ---- configure ---------------------------------------------------------------
 META = Path("data/final/classifier_meta.csv")
 OUT_DIR = Path("data/source_a")
 RATERS = ("one", "two")
@@ -43,13 +43,13 @@ EMOTION_N = 30         # top lines taken from the emotion cues
 MULTI_N = 30           # best lines matching 2+ core themes
 RANDOM_NO_CUE = 50     # lines with no cue match, for estimating misses
 OVERLAP_N = 50         # lines both raters rate
-MIN_CANDIDATES = 30    # below this a theme is "thin" (merge or drop it; don't pad)
+MIN_CANDIDATES = 30    # below this a theme is "thin" - there ended up being no lines that had under min_candidates
 SHORT_WORDS = 5        # lines with fewer words than this lose a point
 POINTS = {"strong": 2, "weak": 1}
 FORCE = "--force" in sys.argv
 
-# Cue lists matching our google doc; Regexes are matched case-insensitively against line_clean.
-# Within a theme a line scores its HIGHEST matching tier once. Edit these BEFORE rating,
+# Cue lists matching our google doc
+# Within a theme a line scores its HIGHEST matching tier once.
 CUES = {
     "self_description": {
         "strong": [r"\bI(?:'m| am) (?:a|an|the|not|just|only|no)\b", r"\bI(?:'ve| have) always been\b",
@@ -84,7 +84,6 @@ CUES = {
     },
 }
 CORE = [t for t in CUES if t != "emotion"]
-# ------------------------------------------------------------------------------
 
 COMPILED = {t: {tier: [re.compile(p, re.I) for p in pats] for tier, pats in tiers.items()}
             for t, tiers in CUES.items()}
@@ -114,11 +113,11 @@ def main():
     meta = pd.read_csv(META, keep_default_na=False)
     df = meta[(meta["split"] == "train") & (meta["label"] == 1)].copy()
     assert len(df), "no train-split Astarion rows found"
-    text_col = "line_clean"            # unmasked, cleaned text: raters read this; cues match on it
+    text_col = "line_clean"            # unmasked, cleaned text
     df = df.reset_index(drop=True)
     print(f"train-split Astarion lines: {len(df)}")
 
-    # ---- step 1: score ----------------------------------------------------------
+    # first, score
     scored = [score_line(t) for t in df[text_col]]
     for theme in CUES:
         df[theme] = [s[0][theme] for s in scored]
@@ -129,7 +128,7 @@ def main():
     rng = np.random.default_rng(SEED)
     df["tiebreak"] = rng.random(len(df))
 
-    # ---- step 2: how many candidates per theme ----------------------------------
+    # how many candidates per theme
     print(f"\n{'theme':24s}{'any match':>10s}{'strong':>8s}{'weak only':>11s}")
     rows = {}
     for theme in CUES:
@@ -141,7 +140,7 @@ def main():
     print(f"{'no cue at all':24s}{none:>10d}")
     print(f"lines matching 2+ core themes: {int((df['n_core'] >= 2).sum())}")
 
-    # ---- step 3: stratified selection -------------------------------------------
+    # stratified selection
     order = lambda d, col: d.sort_values([col, "total", "tiebreak"], ascending=False)
     pool = {}                                   # id -> list of reasons it was picked
     def take(d, tag):
@@ -153,13 +152,13 @@ def main():
     take(df[df["n_core"] >= 2].sort_values(["total", "tiebreak"], ascending=False).head(MULTI_N), "multi")
     n_cued = len(pool)
 
-    # ---- step 4: random lines with no cue, to estimate misses ---------------------
+    # random lines with no cue, to estimate misses - this ended up leading to need for select_backstory.py
     nocue = df[df[list(CUES)].sum(axis=1) == 0]
     take(nocue.sample(n=min(RANDOM_NO_CUE, len(nocue)), random_state=SEED), "random_no_cue")
     print(f"\nselected {n_cued} cue-matched lines + {len(pool) - n_cued} random no-cue lines "
           f"= {len(pool)} to rate")
 
-    # ---- step 5: split between raters -------------------------------------------
+    # split between raters
     ids = rng.permutation(list(pool))
     overlap, rest = ids[:OVERLAP_N], ids[OVERLAP_N:]
     assign = {int(i): list(RATERS) for i in overlap}
@@ -177,7 +176,7 @@ def main():
         sheet.to_csv(OUT_DIR / f"rating_{r}.csv", index=False, encoding="utf-8")
         print(f"rating_{r}.csv: {len(sheet)} lines")
 
-    # ---- step 6: audit trail -----------------------------------------------------
+    # audit trail 
     key = df[df["id"].isin(pool)][["id", text_col, *CUES, "n_core", "total", "cues"]].copy()
     key["picked_for"] = key["id"].map(lambda i: "; ".join(pool[i]))
     key["rated_by"] = key["id"].map(lambda i: "+".join(assign[i]))
@@ -188,8 +187,6 @@ def main():
                   n_train_astarion=len(df), n_selected=len(pool),
                   input=str(META), input_sha256=hashlib.sha256(META.read_bytes()).hexdigest())
     (OUT_DIR / "selection_params.json").write_text(json.dumps(params, indent=2), encoding="utf-8")
-    print("\nwrote selection_params.json: should track its input_sha256 and the cue lists into DECISIONS.md"
-          ".\nDo not open selection_key.csv until both have finished rating.")
 
 
 if __name__ == "__main__":

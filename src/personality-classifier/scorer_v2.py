@@ -1,4 +1,8 @@
 """
+**note: we didn't end up using this model b/c its checkpoint didn't load in the standard model class
+however, this was the first model we explored after the purely essays-based scorer from the prelim presentation
+
+
 scorer.py for KevSun/Personality_LM (RoBERTa-based Big Five regression, Apache-2.0).
 
 Run:
@@ -6,17 +10,6 @@ Run:
     python -m src.personality-classifier.calibrate --scorer kevsun_logits  --k 12
         to compare the two diagnostics
 
-Notes:
-  * The card truncates every input to 64 tokens and a 12-line window is a lot longer, so we try to split
-    the text into chunks of at most 62 tokens, each chunk is scored, and the chunk results are averaged.
-  * The card applies softmax across the five outputs, so the "softmax" variant's five scores sum
-    to 1 and move against each other. The "logits" variant averages the raw outputs instead, which
-    keeps more resolution. Calibrate both and compare.
-  * The card's trait order is agreeableness, openness, conscientiousness, extraversion,
-    neuroticism, so we had to reorder from the original scorer.py.
-  * [NAME] and [LORE] placeholders are removed before scoring.
-
-Pin REVISION to the commit hash on the model page and write it in DECISIONS.md.
 """
 import re
 
@@ -27,7 +20,7 @@ from transformers import AutoModelForSequenceClassification, AutoTokenizer
 from .scorer import TRAITS
 
 MODEL_ID = "KevSun/Personality_LM"
-REVISION = "0ea330575cc401b55933e5f7ac6a9871e72dbeb3"
+REVISION = "0ea330575cc401b55933e5f7ac6a9871e72dbeb3" # specific commit from the hugging face page
 MAX_LEN = 64
 BATCH = 64
 MODEL_ORDER = ["agreeableness", "openness", "conscientiousness", "extraversion", "neuroticism"]

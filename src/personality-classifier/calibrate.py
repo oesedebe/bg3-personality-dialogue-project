@@ -1,9 +1,9 @@
 """
-Calibrate the personality scorer on REAL dev lines.
+this file calibrates the personality scorer on REAL dev lines. (dev so we avoid circulation by using training data, since that was used to create sources a and c)
 
     python -m src.personality-classifier.calibrate --scorer <name> --k 12
 
-Taking this approach because a single Big Five score generated from Astarion's lines is too strict.
+we take this approach because a single Big Five score generated from Astarion's lines is too strict.
 Instead, we want to take the average of each trait and, in the process, decide if any trait is not 
 particularly different between the two classes.
 
@@ -12,7 +12,6 @@ lines (label 0), scores every window, and saves per-trait means, spreads, and se
 plus the raw window scores (used later to place a generated set inside each distribution).
 
 Use K equal to the number of lines in a generated set (12 scenarios -> k=12).
-Only the dev split is used; the test split stays untouched.
 
 """
 import argparse

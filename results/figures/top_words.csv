@@ -1,0 +1,33 @@
+class,rank,word,weight,lines_astarion,lines_other,version
+Astarion,1,darling,2.326,31,1,official
+Astarion,2,oh,2.212,61,13,official
+Astarion,3,just,2.057,187,104,official
+Astarion,4,he,1.884,153,75,official
+Astarion,5,fun,1.884,41,9,official
+Astarion,6,little,1.871,91,46,official
+Astarion,7,probably,1.805,21,1,official
+Astarion,8,although,1.513,22,1,official
+Other,1,lore,-2.781,105,284,official
+Other,2,the,-2.077,589,780,official
+Other,3,githyanki,-1.575,2,32,official
+Other,4,will,-1.559,88,165,official
+Other,5,must,-1.545,20,67,official
+Other,6,lady,-1.449,3,48,official
+Other,7,lady lore,-1.415,0,40,official
+Other,8,perhaps,-1.36,24,55,official
+Astarion,1,darling,2.361,31,1,no placeholders
+Astarion,2,oh,2.238,61,13,no placeholders
+Astarion,3,just,2.133,187,104,no placeholders
+Astarion,4,fun,1.933,41,9,no placeholders
+Astarion,5,little,1.87,91,46,no placeholders
+Astarion,6,he,1.823,153,75,no placeholders
+Astarion,7,probably,1.818,21,1,no placeholders
+Astarion,8,although,1.535,22,1,no placeholders
+Other,1,the,-2.205,589,780,no placeholders
+Other,2,lady,-2.037,3,48,no placeholders
+Other,3,will,-1.622,88,165,no placeholders
+Other,4,githyanki,-1.597,2,32,no placeholders
+Other,5,must,-1.545,20,67,no placeholders
+Other,6,in,-1.385,225,298,no placeholders
+Other,7,perhaps,-1.384,24,55,no placeholders
+Other,8,one,-1.37,68,122,no placeholders

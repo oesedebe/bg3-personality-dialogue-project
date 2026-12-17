@@ -1,6 +1,6 @@
 """
-Score one generation run with the personality scorer and place it between real Other and
-real Astarion, using the dev calibration.
+scores one full generation run with the personality scorer and places it between real Other and
+real Astarion, using the dev calibration(calibrate.py).
 
     python -m src.personality-classifier.score_generations \
         --run results/generations/<run_id>.jsonl \
@@ -14,8 +14,8 @@ are pooled into one text, and scored. For each trait:
         0 = reads like the other companions, 1 = reads like real Astarion
         above 1 overshoots; below 0 reads further from Astarion than Other does
 
-The summary averages position over the diagnostic traits only (traits where real Astarion
-and real Other windows separated during calibration).
+the printed summary averages position over the diagnostic traits only (traits where real Astarion
+and real Other windows separated during calibration). these were conscientiousness and neuroticism
 """
 import argparse
 import json
@@ -42,7 +42,7 @@ def main():
     recs = [json.loads(l) for l in Path(args.run).read_text(encoding="utf-8").splitlines() if l.strip()]
     texts = [preprocess(r["output"]) for r in recs]
     if len(texts) != cal["k"]:
-        print(f"WARNING: scoring {len(texts)} lines, but calibration windows have k={cal['k']}")
+        print(f"warning - scoring {len(texts)} lines, but calibration windows have k={cal['k']}")
 
     score = get_scorer(args.scorer)
     pooled = np.asarray(score([" ".join(texts)]), dtype=float)[0]    # one 5-vector for the whole set

@@ -47,7 +47,7 @@ def main():
     both["diff"] = (both["rating_a"] - both["rating_b"]).abs()
     both["rating_clash"] = both["diff"] > 0
     both["hard_clash"] = both["diff"] == 2                      # one 0 and one 2
-    # theme clash: both rated >=1, both gave a theme, and the themes differ
+    # theme clash: this is the most important conflict - both rated >=1, both gave a theme, and the themes differ
     both["theme_clash"] = ((both["rating_a"] >= 1) & (both["rating_b"] >= 1)
                            & (both["theme_a"] != "") & (both["theme_b"] != "")
                            & (both["theme_a"] != both["theme_b"]))
@@ -63,7 +63,7 @@ def main():
         k = cohen_kappa_score(both["rating_a"].astype(int), both["rating_b"].astype(int), weights="quadratic")
         print(f"weighted kappa (self-consistency, not inter-rater): {k:.2f}")
     except ImportError:
-        print("(install scikit-learn to also get a weighted kappa)")
+        print("(scikit-learn not properly imported)")
     print("\nconfusion (rows = first rating, columns = second):")
     print(pd.crosstab(both["rating_a"].astype(int), both["rating_b"].astype(int)))
 

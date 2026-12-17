@@ -17,7 +17,7 @@ def get_own_content(li):
             name = getattr(child, 'name', None)
 
             if name in ('ul', 'li'):
-                return  # stop since this is a nested reply OR a sibling wrongly nested due to unclosed tags
+                return  # stop since this is a nested reply OR a sibling wrongly nested due to unclosed tags. necessary for the irregular html errors
 
             if name == 'div' and 'npc' in (child.get('class') or []):
                 speaker = child.get_text(strip=True)

@@ -1,15 +1,7 @@
 """
-Generate in-character lines through any OpenAI-compatible chat endpoint.
+used to generate in-character lines through any OpenAI-compatible chat endpoint.
 
-Works with a hosted provider that serves Gemma 2 9B, or with a local Ollama server.
-
-Hosted provider (example):
-    pip install openai
-    export HF_TOKEN=...        # never commit a key
-    python -m src.generation.generate --source b --personality prompts/source_b.txt \
-        --base-url https://router.huggingface.co/v1 \
-        --model "google/gemma-2-9b-it:featherless-ai" \
-        --key-env HF_TOKEN
+we used this through a local Ollama server
 
 Local Ollama (no key needed):
     python -m src.generation.generate --source b --personality prompts/source_b.txt \
@@ -24,8 +16,7 @@ Writes, to results/generations/:
     <run_id>.manifest.json  provider host, model string, decoding settings, template,
                             library versions, and a sha256 of every input
 
-Everything goes in one user message (no system role). Treat the saved outputs as the data, and do not
-regenerate them casually.
+Everything goes in one user message (no system role). we treat the saved outputs as essentially frozen data throughout the project
 """
 import argparse
 import csv

@@ -1,5 +1,6 @@
 """
-Python script for turning text into Big Five scores. Uses the Lily-Trinh/PersonalityTraitsFromText model
+Python script for turning text into Big Five scores. originally used the Lily-Trinh/PersonalityTraitsFromText model
+but now it's the 'hub' for running the other scorers
 
 Everything else calls  get_scorer(name)(texts)  and gets back a numpy array of shape
 (len(texts), 5), columns in TRAITS order, higher = more of the trait.
@@ -13,15 +14,14 @@ Names:
                          leaves punctuation attached to words ("darling," "know."), so
                          many words in normal sentences miss its vocabulary.
 
-Setup for the two essays_* scorers (once):
+Setup for the two essays_* scorers if you want to try it out:
     pip install huggingface_hub nltk==3.8.1
     hf download Lily-Trinh/PersonalityTraitsFromText --local-dir vendor/PersonalityTraitsFromText
     python -m nltk.downloader wordnet omw-1.4
 
 The scorer strips the [NAME] and [LORE] placeholders before scoring. They appear a lot more
-often in Other lines than in Astarion lines, so leaving them in could make the scorer
-"separate" the classes for a reason that has nothing to do with personality. Since this models is a 
-TF-IDF bag-of-words, sentence structure doesn't matter, so stripping placeholders doesn't affect our results negatively.
+often in Other lines than in Astarion lines, so leaving them in might give the scorer a shortcut.
+Since this models is a TF-IDF bag-of-words, sentence structure doesn't matter, so stripping placeholders doesn't affect our results negatively
 """
 import hashlib
 import re
@@ -35,6 +35,7 @@ TRAITS = ["openness", "conscientiousness", "extraversion", "agreeableness", "neu
 MODEL_KEYS = ["O", "C", "E", "A", "N"]
 MODEL_DIR = Path("vendor/PersonalityTraitsFromText")
 PLACEHOLDER = re.compile(r"\[(?:NAME|LORE)\]")
+# needed to include the constant below for some weird error with serializing objects
 ALLOWED_PICKLE_GLOBALS = [
     "numpy.core.multiarray._reconstruct",
     "numpy.ndarray",
@@ -68,8 +69,8 @@ def _dummy(texts):
         words = t.split()
         n = max(len(words), 1)
         rows.append([
-            len(set(words)) / n,                              # lexical variety
-            sum(c.isupper() for c in t) / max(len(t), 1),     # share of capitals
+            len(set(words)) / n,                              
+            sum(c.isupper() for c in t) / max(len(t), 1),     
             t.count("!") / n,
             t.count(",") / n,
             t.count("?") / n,
@@ -80,9 +81,9 @@ def _dummy(texts):
 def _essays_tfidf(clean):
     bundle_path = MODEL_DIR / "pytorch_model.bin"
     if not bundle_path.is_file():
-        raise SystemExit(f"Missing {bundle_path}. See the setup commands at the top of scorer.py.")
+        raise SystemExit(f"Missing {bundle_path}.")
     sys.path.insert(0, str(MODEL_DIR.resolve()))
-    import deployment      # the model repo's own helper module (deployment.py)
+    import deployment      # the model repo's helper module
 
     digest = hashlib.sha256(bundle_path.read_bytes()).hexdigest()
     print(f"loading {bundle_path} (sha256 {digest})")
@@ -123,7 +124,7 @@ def get_scorer(name):
     if name in ("kevsun_softmax", "kevsun_logits"):
         from .scorer_v2 import load_kevsun
         return load_kevsun(logits=(name == "kevsun_logits"))
-    if name == "aleph_big5":
+    if name == "aleph_big5": # only one used
         from .scorer_v3 import load_aleph
         return load_aleph()
     raise ValueError(f"unknown scorer: {name}")

@@ -8,7 +8,7 @@ Run from the repo root after merge_ratings.py:
 Reads   data/source_a/final_ratings.csv, data/source_a/selection_key.csv
 Writes  data/source_a/cue_precision.csv     one row per individual cue (theme, tier, matched text)
 
-Prints
+here are the following questions we want to answer
   1. MISS RATE: among the random lines that matched no cue, the share you rated 2 (and 1 or 2).
   2. PRECISION by theme and tier: among selected lines that matched, the share rated 2.
   3. Does the cue theme agree with the theme YOU assigned? (rated-2 lines only)
@@ -71,7 +71,7 @@ def main():
     cued = df[~random_pool]
     print(f"{len(df)} rated lines: {len(cued)} cue-matched, {int(random_pool.sum())} random no-cue\n")
 
-    # 1. miss rate
+    # miss rate
     r = df[random_pool]
     k2, k12 = int(r["is2"].sum()), int((r["rating"] >= 1).sum())
     lo, hi = wilson(k2, len(r))
@@ -84,7 +84,7 @@ def main():
     if len(missed):
         print(missed.to_string(index=False, max_colwidth=90), "\n")
 
-    # 2. precision by theme and tier
+    # precision by theme and tier
     print("2. PRECISION BY THEME (selected lines that matched; strong = 2 points, weak = 1)")
     print(f"   {'theme':24s}{'strong rated 2':>20s}{'weak rated 2':>20s}")
     for th in CUE_THEMES:
@@ -92,7 +92,7 @@ def main():
         print(f"   {th:24s}{pct(int(s['is2'].sum()), len(s)):>20s}{pct(int(w['is2'].sum()), len(w)):>20s}")
     print()
 
-    # 3. cue theme vs your theme
+    # cue theme vs your theme
     inc = df[df["is2"] & (df["theme"] != "")]
     print("3. CUE THEME vs YOUR THEME (rated-2 lines; cells = lines where that cue theme fired)")
     tab = pd.DataFrame({ct: [int(((inc["theme"] == at) & (inc[ct] > 0)).sum()) for at in THEMES]
@@ -101,7 +101,7 @@ def main():
     tab["total"] = inc["theme"].value_counts().reindex(THEMES).fillna(0).astype(int).values
     print(tab.to_string(), "\n   Large numbers on the diagonal mean the cues find that theme's lines.\n")
 
-    # 4. does the score order lines sensibly
+    # does the score order lines sensibly
     print("4. DOES A HIGHER SCORE MEAN A BETTER LINE? (cue-matched lines only)")
     by = cued.groupby("total")["is2"].agg(["size", "sum"]).rename(columns={"size": "lines", "sum": "rated_2"})
     by["share_2"] = (by["rated_2"] / by["lines"]).round(2)
@@ -109,7 +109,7 @@ def main():
     print(f"   AUC (rated 2 vs not): {auc(cued['total'], cued['is2']):.2f}   (0.5 = no better than chance)")
     print("   The selected lines are already the top-ranked, so the score range is narrow.\n")
 
-    # 5. per-cue precision
+    # per-cue precision
     rows = []
     for _, line in cued.iterrows():
         for item in filter(None, str(line["cues"]).split("; ")):
@@ -138,9 +138,8 @@ def main():
         print(f"5. PER-CUE PRECISION (cues with >= {MIN_CUE_N} rated lines; all cues in cue_precision.csv)")
         shown = g[g["lines"] >= MIN_CUE_N]
         print(shown.to_string(index=False) if len(shown) else "   (no cue has enough lines yet)")
-        print("   Flags are prompts, not rules: read the lines before changing a cue.\n")
 
-    # 6. theme support
+    # theme support
     print("6. RATED-2 LINES PER THEME (what the profile can be written from)")
     for th in THEMES:
         n2 = int(((df["theme"] == th) & df["is2"]).sum())

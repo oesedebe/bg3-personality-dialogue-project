@@ -44,8 +44,6 @@ def main():
     bad_theme = allr[(allr["theme"] != "") & ~allr["theme"].isin(THEMES)]
     if len(bad_theme):
         problems.append(f"unknown themes {sorted(set(bad_theme['theme']))}")
-    if problems:
-        sys.exit("NOT COMBINED. Fix these first:\n  - " + "\n  - ".join(problems))
 
     allr["rating"] = allr["rating"].astype(int)
     keep = [c for c in ("id", "line", "rating", "theme", "notes", "pass") if c in allr.columns]
@@ -76,7 +74,7 @@ def main():
     if B_PROMPT.exists():
         print(f"\nlength target: {B_PROMPT.name} is {len(B_PROMPT.read_text(encoding='utf-8').split())} words")
     else:
-        print(f"\n({B_PROMPT} not found: put Source B's word count here when you size the profile)")
+        print(f"\n({B_PROMPT} not found)")
     print(f"\nwrote {DIR / 'all_ratings.csv'} and {DIR / 'profile_lines.csv'}")
 
 

@@ -1,19 +1,19 @@
 """
 Extra check for Source A: find lines about what was done to him, or what he planned, since a lot of the randomly sampled lines were rated a 1/2, indicating we may have missed valuable info
 
-select (once):
+run first:
     python -m src.data.source-a.select_backstory
   Reads   data/final/classifier_meta.csv (train-split Astarion lines), data/source_a/final_ratings.csv
   Writes  data/source_a/rating_backstory.csv     fill in rating (0/1/2) and theme, same rubric as before
           data/source_a/backstory_key.csv        which cue matched; open only after rating
           data/source_a/backstory_params.json    cues, parameters, input hash (copy into DECISIONS.md)
 
-after rating:
+then run after rating:
     python -m src.data.source-a.select_backstory --finish
   Validates the ratings and writes data/source_a/final_ratings_backstory.csv (same columns as
-  final_ratings.csv plus the cue group). doesn't touch final_ratings.csv. 
+  final_ratings.csv plus the cue group). doesn't touch final_ratings.csv!! 
 
-Lines already rated in the main pass are excluded. This is a targeted sample towards Astarion's backstory.
+Lines already rated in the main pass are excluded. this is just a targeted sample towards Astarion's backstory.
 """
 import hashlib
 import json
@@ -38,14 +38,14 @@ PER_GROUP = 25
 FORCE = "--force" in sys.argv
 FINISH = "--finish" in sys.argv
 
-# Regexes, case-insensitive, matched on line_clean (unmasked, so the former master's name is visible).
+# matched on line_clean from classifier_meta.csv (unmasked, so the former master's name is visible).
 CUES = {
     "done_to_me": [r"\b(?:did|made|had|forced|left|took|gave|taught|told|kept|put|sent|turned) me\b",
                    r"\bdid (?:it|that|this|things) to me\b", r"\bto me\b.*\bhe\b", r"\bhe\b.*\bto me\b"],
     "past_plan": [r"\bI had (?:a|my) plan\b", r"\bmy plan was\b", r"\bI planned\b"],
     "former_master": [r"\bCazador\b", r"\bmy master\b", r"\bmy former master\b"],
 }
-# ------------------------------------------------------------------------------
+
 COMPILED = {g: [re.compile(p, re.I) for p in pats] for g, pats in CUES.items()}
 
 
